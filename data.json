@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": 1795944536851,
-  "lastCheckAt": 1795944536851,
-  "nextCheckAt": 1795945436851,
+  "generatedAt": 1795975950681,
+  "lastCheckAt": 1795975950681,
+  "nextCheckAt": 1795976850681,
   "watch": {
     "repos": [
       "oceanbase/seekdb",
@@ -23,7 +23,7 @@
     {
       "name": "oceanbase/seekdb",
       "url": "https://github.com/oceanbase/seekdb",
-      "branchCount": 144,
+      "branchCount": 145,
       "tagCount": 9,
       "branches": [
         {
@@ -138,15 +138,20 @@
         },
         {
           "name": "peg-parser-rebase-20261127",
-          "sha": "4ebcaae4c1ce0190c926cbe4117213db0cbacec1",
+          "sha": "5a12c2f32d686505654a012066cf25fc1b2e73c8",
           "url": "https://github.com/oceanbase/seekdb/tree/peg-parser-rebase-20261127"
+        },
+        {
+          "name": "tmp/del-copt-nfs-map-20261129",
+          "sha": "7810e648156534e9b80c320c648de5896d7e7bbe",
+          "url": "https://github.com/oceanbase/seekdb/tree/tmp/del-copt-nfs-map-20261129"
         }
       ]
     },
     {
       "name": "oceanbase/powercontext",
       "url": "https://github.com/oceanbase/powercontext",
-      "branchCount": 107,
+      "branchCount": 109,
       "tagCount": 37,
       "branches": [
         {
@@ -361,6 +366,30 @@
     }
   ],
   "events": [
+    {
+      "ts": "2026-11-29T18:12:24.646Z",
+      "kind": "branch_new",
+      "repo": "oceanbase/seekdb",
+      "branch": "tmp/del-copt-nfs-map-20261129",
+      "sha": "7810e648156534e9b80c320c648de5896d7e7bbe",
+      "title": "oceanbase/seekdb 新分支 tmp/del-copt-nfs-map-20261129",
+      "url": "https://github.com/oceanbase/seekdb/tree/tmp/del-copt-nfs-map-20261129",
+      "strong": false,
+      "score": 1,
+      "clone": null
+    },
+    {
+      "ts": "2026-11-29T18:12:24.645Z",
+      "kind": "branch_update",
+      "repo": "oceanbase/seekdb",
+      "branch": "peg-parser-rebase-20261127",
+      "sha": "5a12c2f32d686505654a012066cf25fc1b2e73c8",
+      "title": "oceanbase/seekdb 分支 peg-parser-rebase-20261127 更新",
+      "url": "https://github.com/oceanbase/seekdb/compare/4ebcaae4c1ce0190c926cbe4117213db0cbacec1...5a12c2f32d686505654a012066cf25fc1b2e73c8",
+      "strong": false,
+      "score": 1,
+      "clone": null
+    },
     {
       "ts": "2026-11-27T12:22:51.438Z",
       "kind": "branch_new",
@@ -1265,6 +1294,6 @@
   "clones": [],
   "stats": {
     "repos": 5,
-    "events": 75
+    "events": 77
   }
 }

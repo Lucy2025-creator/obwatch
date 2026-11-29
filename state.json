@@ -130,11 +130,11 @@
         "gh-17-delete-unused-wait-event": "be4fdffc23d96b010ca76703042aa1594a1c970e",
         "harness/issue/2026052000116213423": "fe5df4468b5b0a92fc955295d429806ff3b718e8",
         "master.bak": "b4c1b0655e70aa50f59f59a691dee602d6665954",
-        "master": "8d62ba232004c6fe6403c7802a92cb7b80b6a24a",
+        "master": "d1541f47395e1441823395eacb29a234af20e9d1",
         "palf-rust-single-stream-macos-test": "0a65ce65cff3864b94134bba5a11b80d1f79cd30",
         "peg-mysqltest-dc35afd29": "dc35afd29fe13ebbd1605dd50806ca88d5106ceb",
         "peg-parser-mvp": "79c3abbc8f876bfbfc341fc2b9ffd6468fec62a3",
-        "peg-parser-rebase-20261127": "4ebcaae4c1ce0190c926cbe4117213db0cbacec1",
+        "peg-parser-rebase-20261127": "5a12c2f32d686505654a012066cf25fc1b2e73c8",
         "release/1.2.0": "099c95dab1e999baa1ce3c087b3abd75a3991e1a",
         "release/1.3.0": "aeadfb274c414ccb78ac502c4268b289372fac77",
         "release/1.4.0": "bf450b4c8deb3c45d85efb1bd5f43e282d101914",
@@ -144,6 +144,7 @@
         "seek1401-dcl-lock-context-fix": "f79e645a8f03df90cbc3a9f82f212c96312a01e8",
         "seek-763-having-sqlancer-mismatch": "7ed3a295d5acfe3b6d9f04bb32ca6d0434ce0f25",
         "test/seek-1478-tablet-memory-budget": "935ed052431bc67e83fdf8f07a66f9e0068f7ccf",
+        "tmp/del-copt-nfs-map-20261129": "7810e648156534e9b80c320c648de5896d7e7bbe",
         "willlling/integer-column-range-warnings": "e0b76ea68ba89dfa5923805e275446c12d494912",
         "windows-mysqltest-fix": "a9a24a3113e52e5c2be90f49ca7af8d0255b0b41",
         "windows-mysqltest-fix-merged": "cbc22e259da81e3976f35f38ae0720d769b6cfad",
@@ -208,14 +209,16 @@
         "codex/desktop-release-publication-2112": "f302dfd4f8c421a1dafc0071c0fe073f4dd6e304",
         "codex/desktop-runtime-2105": "0577b34c6a120f2bb33d8ffa9a87a0bbbd00dc66",
         "codex/docs-harbor-evaluation-harness": "ed06913d5953ce176da6e376f866e8a7bc047873",
+        "codex/dsh-claude-desktop-discovery": "56b19fef32aeb6b9b90027e8d0e24ce789a39f9b",
         "codex/dsh-companion-memory": "a62abae5324541eda39284daff7beb8c139ec9de",
-        "codex/dsh-handoff-claude-cli": "f21d79f26083981ffd64d63f54d606295d537380",
+        "codex/dsh-handoff-claude-cli": "16acfba1925002fb02dcca9d97b719b4d9fe139b",
         "codex/dsh-handoff-codex-desktop": "84363fda1e0cf8c4cc0f0b7d3850b69eec07716d",
         "codex/dsh-handoff-host-wiring": "51f3b8fdfcdc438e8128b42a5a791bd45d8886ff",
-        "codex/dsh-handoff-preflight": "3bbbf5272367a34fa0c1be1b6fc1a3fb70924e74",
+        "codex/dsh-handoff-preflight": "c6263bdcb2070e7de886fb3b163b4e08e041843e",
         "codex/dsh-handoff-receipts": "294d857eb6b4a04b2e3958895c4aa995f7f9782b",
         "codex/dsh-handoff-workflow": "f3544d8e7fa61aa40ce7eef6d80848cd567f6474",
         "codex/dsh-panel-updates": "c5e4ec14e38051bd0c3c7a55421771294965cbbb",
+        "codex/dsh-pet-dashboard-acceptance": "ba72ad6e6f020de2ce98d3f31dcc7a2bf793d728",
         "codex/dsh-pet-memory-2606": "bc046e6623f9804d2acf5aadbac57fc1d8c3af75",
         "codex/fix-2340-redundant-memory-revisions": "38790cd89e38699259d4f110ccb54baf48de6dde",
         "codex/fix-2372-dsh-v4-messages": "94382b03bad458bf9a5be620fcdfa917d8b9a965",
@@ -258,7 +261,7 @@
         "dev_1.2.0_0420": "0719b52272a8d2b0b1b1e23cf458294252ae1d7a",
         "docs/rfc-1614-remove-internal-requirement-link": "d9264c911f36079f3da048d38295b83af5893e6c",
         "fix/install-latest-default": "1ba6bd0bd48132b1853655a61ef009440cf4173b",
-        "master": "476bd2ccc4b6ff54e6d9078ca1290cc632cd01d1",
+        "master": "df2cee041f4afa780bbb84a7903e691897f7004b",
         "powermem_v1.0.0": "e080b2c6b72170dd71701c4dd1a061b570c7aff0",
         "refactor/shared-agent-resources": "710c32993ab111516cb50c600773a434427dbd44",
         "release/v1.1.1": "82b05b6f9a1622e8edeaf4a1263f774d93666f59",
@@ -2004,6 +2007,43 @@
         ]
       },
       "readme": ""
+    },
+    {
+      "id": "3b9854ae63b7",
+      "ts": "2026-11-29T18:12:24.645Z",
+      "kind": "branch_update",
+      "repo": "oceanbase/seekdb",
+      "branch": "peg-parser-rebase-20261127",
+      "sha": "5a12c2f32d686505654a012066cf25fc1b2e73c8",
+      "prevSha": "4ebcaae4c1ce0190c926cbe4117213db0cbacec1",
+      "title": "oceanbase/seekdb 分支 peg-parser-rebase-20261127 更新",
+      "url": "https://github.com/oceanbase/seekdb/compare/4ebcaae4c1ce0190c926cbe4117213db0cbacec1...5a12c2f32d686505654a012066cf25fc1b2e73c8",
+      "topic": {
+        "score": 1,
+        "strong": false,
+        "hits": [
+          "2026"
+        ]
+      },
+      "readme": ""
+    },
+    {
+      "id": "bf80472d9221",
+      "ts": "2026-11-29T18:12:24.646Z",
+      "kind": "branch_new",
+      "repo": "oceanbase/seekdb",
+      "branch": "tmp/del-copt-nfs-map-20261129",
+      "sha": "7810e648156534e9b80c320c648de5896d7e7bbe",
+      "title": "oceanbase/seekdb 新分支 tmp/del-copt-nfs-map-20261129",
+      "url": "https://github.com/oceanbase/seekdb/tree/tmp/del-copt-nfs-map-20261129",
+      "topic": {
+        "score": 1,
+        "strong": false,
+        "hits": [
+          "2026"
+        ]
+      },
+      "readme": ""
     }
   ],
   "seen": [
@@ -2081,8 +2121,10 @@
     "7ed304943c07",
     "4e676f26b5db",
     "c83f0d82458b",
-    "a63773eb8185"
+    "a63773eb8185",
+    "3b9854ae63b7",
+    "bf80472d9221"
   ],
-  "lastPublishAt": 1795944536851,
-  "lastPublishHash": "02efde1d61b7"
+  "lastPublishAt": 1795975950682,
+  "lastPublishHash": "f2e8e0e573f7"
 }
