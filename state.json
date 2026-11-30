@@ -48,6 +48,7 @@
         "codex/package-time-20261112": "b7a919197b81386e1d9c97881b35117b59f68faa",
         "codex/palf-log-buffer-redesign": "c7545f7d1015c3f339e92a0b80c666a72254b023",
         "codex/px-provider-condition-lifetime": "ecf317de615eb159d755ae2bea2bd0f3cd8c0e17",
+        "codex/remove-concurrent-ddl": "999988a48da77ef64dc19e57c13e90f5b7cdc113",
         "codex/remove-obd-mysqltest": "891cf39306fbe254949169c3bbc708d78152ee12",
         "codex/rpm-repack-20261112": "904617dd83ed550710b394481830383b8791cd8d",
         "codex/rust-expr-execution": "bb5aa8698432c361e86fe83c4afb96dfe1e07337",
@@ -130,7 +131,7 @@
         "gh-17-delete-unused-wait-event": "be4fdffc23d96b010ca76703042aa1594a1c970e",
         "harness/issue/2026052000116213423": "fe5df4468b5b0a92fc955295d429806ff3b718e8",
         "master.bak": "b4c1b0655e70aa50f59f59a691dee602d6665954",
-        "master": "d8dec2590bc051f43c9cc47ba7272be9fa4c21ee",
+        "master": "5e475af431943562a093872d08dfef30c773c693",
         "palf-rust-single-stream-macos-test": "0a65ce65cff3864b94134bba5a11b80d1f79cd30",
         "peg-mysqltest-dc35afd29": "dc35afd29fe13ebbd1605dd50806ca88d5106ceb",
         "peg-parser-mvp": "79c3abbc8f876bfbfc341fc2b9ffd6468fec62a3",
@@ -168,6 +169,7 @@
         "archive/powercontext-main": "8d68e1a3e2c0f8e829886e49184bec6c15fd9ef9",
         "archive/powermem": "9d1b48449345b1ec7af1144aa1b81bb776478851",
         "ci/public-content-check": "3650539c128966470c87bedd1ae9c287dd20f13f",
+        "codex/alias-recall-default-off": "dd99f8bcfdb26f3321daf78d878cb7198a242456",
         "codex/artifact-upload-python-validation-20261121": "732f45038b6426a9337d88c6723c843388857f03",
         "codex/artifact-upload-validation-20261121": "d2eeda8d34d340616da749703da87f8d58029d17",
         "codex/cache-post-validation-20261121": "ac6c56615527dc134cb4c56dea2feea5da98ef21",
@@ -248,7 +250,7 @@
         "codex/release-1.6.0-candidate-gate": "e6020b564073ed1114ccb3dc6770bb159fb648b7",
         "codex/release-v1.5.0": "ecff5fcfc0af1e510149c06956c1abd4cab392d2",
         "codex/remove-redundant-tests": "ddb117230c96bc90096199267726de2963ef4b4b",
-        "codex/revert-pr-2630": "38dd194db493345ae13ca7dbbebfe814aa5ce73c",
+        "codex/revert-pr-2630": "cdfd44383ad36bda08b4b768160b6718dbd5409c",
         "codex/rfc-text-material-import": "ed3886ac6dea10a32dd8dc133adfbb44bd53565e",
         "codex/uv-bootstrap-download-retry": "4b8ec98c365fd9e5ad66334b347870c55bd434a1",
         "codex/website-seo-llm-exports": "1f0b4b61027876e19d1b733a7104fef7af89f6a4",
@@ -2138,6 +2140,6 @@
     "bf80472d9221",
     "989e244bdda4"
   ],
-  "lastPublishAt": 1796028758721,
-  "lastPublishHash": "03243681a94f"
+  "lastPublishAt": 1796076284463,
+  "lastPublishHash": "8396b3261251"
 }
