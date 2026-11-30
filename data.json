@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": 1795998168759,
-  "lastCheckAt": 1795998168759,
-  "nextCheckAt": 1795999068759,
+  "generatedAt": 1796028758720,
+  "lastCheckAt": 1796028758720,
+  "nextCheckAt": 1796029658720,
   "watch": {
     "repos": [
       "oceanbase/seekdb",
@@ -23,7 +23,7 @@
     {
       "name": "oceanbase/seekdb",
       "url": "https://github.com/oceanbase/seekdb",
-      "branchCount": 145,
+      "branchCount": 144,
       "tagCount": 9,
       "branches": [
         {
@@ -137,11 +137,6 @@
           "url": "https://github.com/oceanbase/seekdb/tree/harness/issue/2026052000116213423"
         },
         {
-          "name": "peg-parser-rebase-20261127",
-          "sha": "5a12c2f32d686505654a012066cf25fc1b2e73c8",
-          "url": "https://github.com/oceanbase/seekdb/tree/peg-parser-rebase-20261127"
-        },
-        {
           "name": "tmp/del-copt-nfs-map-20261129",
           "sha": "7810e648156534e9b80c320c648de5896d7e7bbe",
           "url": "https://github.com/oceanbase/seekdb/tree/tmp/del-copt-nfs-map-20261129"
@@ -151,7 +146,7 @@
     {
       "name": "oceanbase/powercontext",
       "url": "https://github.com/oceanbase/powercontext",
-      "branchCount": 109,
+      "branchCount": 112,
       "tagCount": 37,
       "branches": [
         {
@@ -366,6 +361,18 @@
     }
   ],
   "events": [
+    {
+      "ts": "2026-11-30T08:52:30.697Z",
+      "kind": "branch_deleted",
+      "repo": "oceanbase/seekdb",
+      "branch": "peg-parser-rebase-20261127",
+      "sha": null,
+      "title": "oceanbase/seekdb 比赛相关分支被删除：peg-parser-rebase-20261127",
+      "url": "https://github.com/oceanbase/seekdb/branches",
+      "strong": false,
+      "score": 0,
+      "clone": null
+    },
     {
       "ts": "2026-11-29T18:12:24.646Z",
       "kind": "branch_new",
@@ -1294,6 +1301,6 @@
   "clones": [],
   "stats": {
     "repos": 5,
-    "events": 77
+    "events": 78
   }
 }
