@@ -52,6 +52,7 @@
         "codex/rpm-repack-20261112": "904617dd83ed550710b394481830383b8791cd8d",
         "codex/rust-expr-execution": "bb5aa8698432c361e86fe83c4afb96dfe1e07337",
         "codex/rust-transaction-engine": "79120d5c1d05947dff9931c267b3c30c803e8fac",
+        "codex/rust-vector-engine": "6e087a6b4b000d3333a360e8bb29da52e0d746de",
         "codex/seek589-product-kernel": "275a85972b9220391e12e54d8009eabb25c413a7",
         "codex/seek589-product-kernel-cms-v2": "60aa7d4c88de12f0b89a2bdc02f69a4affa6a193",
         "codex/seek589-sindi-buffer-experiment": "94c216d989f8d76e78f27aa01d2d93a5153a7a8c",
@@ -2154,6 +2155,6 @@
     "bf80472d9221",
     "989e244bdda4"
   ],
-  "lastPublishAt": 1796401041796,
-  "lastPublishHash": "889d6a5db927"
+  "lastPublishAt": 1796426838671,
+  "lastPublishHash": "ce10dbbadf19"
 }

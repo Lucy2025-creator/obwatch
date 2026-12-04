@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": 1796401041795,
-  "lastCheckAt": 1796401041795,
-  "nextCheckAt": 1796401941795,
+  "generatedAt": 1796426838670,
+  "lastCheckAt": 1796426838670,
+  "nextCheckAt": 1796427738670,
   "watch": {
     "repos": [
       "oceanbase/seekdb",
@@ -23,7 +23,7 @@
     {
       "name": "oceanbase/seekdb",
       "url": "https://github.com/oceanbase/seekdb",
-      "branchCount": 148,
+      "branchCount": 149,
       "tagCount": 9,
       "branches": [
         {
