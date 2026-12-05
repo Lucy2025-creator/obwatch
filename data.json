@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": 1796426838670,
-  "lastCheckAt": 1796426838670,
-  "nextCheckAt": 1796427738670,
+  "generatedAt": 1796445583008,
+  "lastCheckAt": 1796445583008,
+  "nextCheckAt": 1796446483008,
   "watch": {
     "repos": [
       "oceanbase/seekdb",
@@ -38,7 +38,7 @@
         },
         {
           "name": "2026-competition-final",
-          "sha": "30a2eac120eb1cbd72fcde64eea02b088cac8e71",
+          "sha": "c41d1c5005ab8df538765e1a5e477191ddf089e2",
           "url": "https://github.com/oceanbase/seekdb/tree/2026-competition-final"
         },
         {
@@ -361,6 +361,18 @@
     }
   ],
   "events": [
+    {
+      "ts": "2026-12-05T04:39:37.130Z",
+      "kind": "branch_update",
+      "repo": "oceanbase/seekdb",
+      "branch": "2026-competition-final",
+      "sha": "c41d1c5005ab8df538765e1a5e477191ddf089e2",
+      "title": "oceanbase/seekdb 分支 2026-competition-final 更新",
+      "url": "https://github.com/oceanbase/seekdb/compare/30a2eac120eb1cbd72fcde64eea02b088cac8e71...c41d1c5005ab8df538765e1a5e477191ddf089e2",
+      "strong": true,
+      "score": 12,
+      "clone": null
+    },
     {
       "ts": "2026-11-30T08:52:30.697Z",
       "kind": "branch_deleted",
@@ -1301,6 +1313,6 @@
   "clones": [],
   "stats": {
     "repos": 5,
-    "events": 78
+    "events": 79
   }
 }
