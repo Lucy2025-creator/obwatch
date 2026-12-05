@@ -6,7 +6,7 @@
       "branches": {
         "2025-final-competition": "12cd8fd431b11759f485bf8cd4e9477c548cbcb1",
         "2026-competition": "5bce9e06d1281347ad61344e4b01fab9158c58a2",
-        "2026-competition-final": "c41d1c5005ab8df538765e1a5e477191ddf089e2",
+        "2026-competition-final": "d2742de15b38bef704d6cacb13b822d893f954f6",
         "2026-competition-round2": "f4d4e26653af823a7601668802f80e374ad6643c",
         "SEEK-1176-CUT-rebased": "e0ac5e7ae6cf4bc5f5fbd2a541272bcc4ac2ee1b",
         "agent/seek-798-database-charset": "cc0e3ea9e6add6d57961def968ec59516bb14879",
@@ -52,7 +52,7 @@
         "codex/rpm-repack-20261112": "904617dd83ed550710b394481830383b8791cd8d",
         "codex/rust-expr-execution": "bb5aa8698432c361e86fe83c4afb96dfe1e07337",
         "codex/rust-transaction-engine": "79120d5c1d05947dff9931c267b3c30c803e8fac",
-        "codex/rust-vector-engine": "6e087a6b4b000d3333a360e8bb29da52e0d746de",
+        "codex/rust-vector-engine": "23eff9184fbd87f014569c7c737468f03942a0ae",
         "codex/seek589-product-kernel": "275a85972b9220391e12e54d8009eabb25c413a7",
         "codex/seek589-product-kernel-cms-v2": "60aa7d4c88de12f0b89a2bdc02f69a4affa6a193",
         "codex/seek589-sindi-buffer-experiment": "94c216d989f8d76e78f27aa01d2d93a5153a7a8c",
@@ -280,7 +280,7 @@
         "feat/kb-retrieval-optimization": "1e6c49d478ee847a8349e62834fbecb921b69f96",
         "feat/pc-mate-feishu-reply-fixes": "77f3d178bf9e078fb3683b1eb3fa300632da83e9",
         "fix/seekdb-storage-compatibility": "bf9ed15137eb5beb9c751d588fa6af51644b3ef9",
-        "master": "1dc5a53169a518aa8a780ecbe732d231f9cb960b",
+        "master": "5b61b99fd1545173222876368fbca433ace169fe",
         "powermem_v1.0.0": "e080b2c6b72170dd71701c4dd1a061b570c7aff0",
         "release/v1.1.1": "82b05b6f9a1622e8edeaf4a1263f774d93666f59",
         "release/v1.1.5": "6a6b1bd06fa2888b3ce5e61a6b02ae32f144ad1c",
@@ -2095,6 +2095,28 @@
         ]
       },
       "readme": ""
+    },
+    {
+      "id": "c5f1e0511195",
+      "ts": "2026-12-05T13:48:13.224Z",
+      "kind": "branch_update",
+      "repo": "oceanbase/seekdb",
+      "branch": "2026-competition-final",
+      "sha": "d2742de15b38bef704d6cacb13b822d893f954f6",
+      "prevSha": "c41d1c5005ab8df538765e1a5e477191ddf089e2",
+      "title": "oceanbase/seekdb 分支 2026-competition-final 更新",
+      "url": "https://github.com/oceanbase/seekdb/compare/c41d1c5005ab8df538765e1a5e477191ddf089e2...d2742de15b38bef704d6cacb13b822d893f954f6",
+      "topic": {
+        "score": 12,
+        "strong": true,
+        "hits": [
+          "competition",
+          "2026",
+          "(final|qualifier)",
+          "分支名含赛事词"
+        ]
+      },
+      "readme": ""
     }
   ],
   "seen": [
@@ -2176,8 +2198,9 @@
     "3b9854ae63b7",
     "bf80472d9221",
     "989e244bdda4",
-    "31ea9148bd6d"
+    "31ea9148bd6d",
+    "c5f1e0511195"
   ],
-  "lastPublishAt": 1796445583009,
-  "lastPublishHash": "02d8412230e5"
+  "lastPublishAt": 1796478498930,
+  "lastPublishHash": "44628b0a05d0"
 }
