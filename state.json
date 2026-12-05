@@ -52,7 +52,7 @@
         "codex/rpm-repack-20261112": "904617dd83ed550710b394481830383b8791cd8d",
         "codex/rust-expr-execution": "bb5aa8698432c361e86fe83c4afb96dfe1e07337",
         "codex/rust-transaction-engine": "79120d5c1d05947dff9931c267b3c30c803e8fac",
-        "codex/rust-vector-engine": "23eff9184fbd87f014569c7c737468f03942a0ae",
+        "codex/rust-vector-engine": "4f736a64605e0b38871093f37013f0ba8c0b17f2",
         "codex/seek589-product-kernel": "275a85972b9220391e12e54d8009eabb25c413a7",
         "codex/seek589-product-kernel-cms-v2": "60aa7d4c88de12f0b89a2bdc02f69a4affa6a193",
         "codex/seek589-sindi-buffer-experiment": "94c216d989f8d76e78f27aa01d2d93a5153a7a8c",
@@ -263,6 +263,7 @@
         "codex/readme-feishu-community-qr": "1a9cf4a7d81d0d6b68a62764673f41f2b479b972",
         "codex/release-1.6.0-candidate-gate": "e6020b564073ed1114ccb3dc6770bb159fb648b7",
         "codex/release-v1.5.0": "ecff5fcfc0af1e510149c06956c1abd4cab392d2",
+        "codex/revert-pr-2872": "a2a4dd66ab4e30e0deed345c816c62da5a87663b",
         "codex/rfc-text-material-import": "ed3886ac6dea10a32dd8dc133adfbb44bd53565e",
         "codex/uv-bootstrap-download-retry": "4b8ec98c365fd9e5ad66334b347870c55bd434a1",
         "codex/windows-log-probe-20261121": "e623d1a9756fec2504a95897846fcad5f98f8998",
@@ -280,7 +281,7 @@
         "feat/kb-retrieval-optimization": "1e6c49d478ee847a8349e62834fbecb921b69f96",
         "feat/pc-mate-feishu-reply-fixes": "77f3d178bf9e078fb3683b1eb3fa300632da83e9",
         "fix/seekdb-storage-compatibility": "bf9ed15137eb5beb9c751d588fa6af51644b3ef9",
-        "master": "5b61b99fd1545173222876368fbca433ace169fe",
+        "master": "bb7cedf2d1dc5d0e83b1e9cc04f7e6ee2e0d682c",
         "powermem_v1.0.0": "e080b2c6b72170dd71701c4dd1a061b570c7aff0",
         "release/v1.1.1": "82b05b6f9a1622e8edeaf4a1263f774d93666f59",
         "release/v1.1.5": "6a6b1bd06fa2888b3ce5e61a6b02ae32f144ad1c",
@@ -2201,6 +2202,6 @@
     "31ea9148bd6d",
     "c5f1e0511195"
   ],
-  "lastPublishAt": 1796478498930,
-  "lastPublishHash": "44628b0a05d0"
+  "lastPublishAt": 1796507131544,
+  "lastPublishHash": "a6fe4c0e0a4f"
 }
