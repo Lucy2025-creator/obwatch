@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": 1796507131544,
-  "lastCheckAt": 1796507131544,
-  "nextCheckAt": 1796508031544,
+  "generatedAt": 1796526060145,
+  "lastCheckAt": 1796526060145,
+  "nextCheckAt": 1796526960145,
   "watch": {
     "repos": [
       "oceanbase/seekdb",
@@ -361,6 +361,18 @@
     }
   ],
   "events": [
+    {
+      "ts": "2026-12-06T03:00:59.400Z",
+      "kind": "user_repo_new",
+      "repo": "hnwyllmm/cube-geometry",
+      "branch": null,
+      "sha": null,
+      "title": "hnwyllmm 新建仓库 cube-geometry",
+      "url": "https://github.com/hnwyllmm/cube-geometry",
+      "strong": false,
+      "score": 0,
+      "clone": null
+    },
     {
       "ts": "2026-12-05T13:48:13.224Z",
       "kind": "branch_update",
@@ -1307,18 +1319,6 @@
       "url": "https://github.com/oceanbase/seekdb-deps",
       "strong": false,
       "score": 0,
-      "clone": null
-    },
-    {
-      "ts": "2026-11-04T11:25:57.213Z",
-      "kind": "branch_new",
-      "repo": "oceanbase/seekdb",
-      "branch": "2026-competition-round2",
-      "sha": "c50c1d806e4ca9852c40f3d6cb38b25142972c89",
-      "title": "oceanbase/seekdb 新分支 2026-competition-round2",
-      "url": "https://github.com/oceanbase/seekdb/tree/2026-competition-round2",
-      "strong": true,
-      "score": 10,
       "clone": null
     }
   ],

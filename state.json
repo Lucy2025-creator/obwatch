@@ -648,7 +648,8 @@
       "vdisk",
       "memcheck_rt",
       "cmd_helper",
-      "console"
+      "console",
+      "cube-geometry"
     ],
     "PsiACE": [
       "dohnuts",
@@ -682,26 +683,6 @@
     ]
   },
   "events": [
-    {
-      "id": "d1db850137d0",
-      "ts": "2026-11-04T11:25:57.213Z",
-      "kind": "branch_new",
-      "repo": "oceanbase/seekdb",
-      "branch": "2026-competition-round2",
-      "sha": "c50c1d806e4ca9852c40f3d6cb38b25142972c89",
-      "title": "oceanbase/seekdb 新分支 2026-competition-round2",
-      "url": "https://github.com/oceanbase/seekdb/tree/2026-competition-round2",
-      "topic": {
-        "score": 10,
-        "strong": true,
-        "hits": [
-          "competition",
-          "2026",
-          "分支名含赛事词"
-        ]
-      },
-      "readme": ""
-    },
     {
       "id": "1e1e8c4d2dc3",
       "ts": "2026-11-04T11:26:01.610Z",
@@ -2118,6 +2099,22 @@
         ]
       },
       "readme": ""
+    },
+    {
+      "id": "b8da9794343d",
+      "ts": "2026-12-06T03:00:59.400Z",
+      "kind": "user_repo_new",
+      "repo": "hnwyllmm/cube-geometry",
+      "title": "hnwyllmm 新建仓库 cube-geometry",
+      "url": "https://github.com/hnwyllmm/cube-geometry",
+      "created": "2026-12-06T01:49:02Z",
+      "desc": "",
+      "topic": {
+        "score": 0,
+        "strong": false,
+        "hits": []
+      },
+      "readme": ""
     }
   ],
   "seen": [
@@ -2200,8 +2197,9 @@
     "bf80472d9221",
     "989e244bdda4",
     "31ea9148bd6d",
-    "c5f1e0511195"
+    "c5f1e0511195",
+    "b8da9794343d"
   ],
-  "lastPublishAt": 1796507131544,
-  "lastPublishHash": "a6fe4c0e0a4f"
+  "lastPublishAt": 1796526060145,
+  "lastPublishHash": "b516fdde77bb"
 }
