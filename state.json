@@ -245,6 +245,7 @@
         "codex/fix-twine-metadata-check": "c1f70324720605c8471ab458a776c11e6f06d32c",
         "codex/fix-windows-cli-startup": "88431897711c1a6daf644e4e48b9d1e090b97c3e",
         "codex/harbor-shared-download-cache": "169ad491c8a48283fd4cfea51e009a6edb508294",
+        "codex/issue-3080-space-picker-hardening": "5bb485c6cdc4d3a9424ac3103cd744f0a2c2057f",
         "codex/managed-ops-intel-candidate-20261122": "57bee628184dc3ae96ad22209405b137d80a80ed",
         "codex/managed-ops-intel-diagnostic-20261122": "a1b30f0d092d91c11fee6c811ad9571ed7e139f1",
         "codex/minimax-m4-blog": "afb49123f28598a1d78ca66fbf3065c069e48b79",
@@ -279,11 +280,14 @@
         "dev_1.2.0": "d023991c4112238d0be80414a7e61015a4be46ba",
         "dev_1.2.0_0420": "0719b52272a8d2b0b1b1e23cf458294252ae1d7a",
         "docs/rfc-1614-remove-internal-requirement-link": "d9264c911f36079f3da048d38295b83af5893e6c",
+        "feat/desktop-model-settings-2818": "226b782b66aaf8eb6d06917b026277555ac9a0e6",
         "feat/kb-retrieval-optimization": "1e6c49d478ee847a8349e62834fbecb921b69f96",
         "feat/pc-mate-feishu-reply-fixes": "77f3d178bf9e078fb3683b1eb3fa300632da83e9",
-        "fix/desktop-issue-3019": "df91a7cc8b5c64c24f541ab8d70b21d012ee4e86",
+        "fix/desktop-issue-3019": "0f6f565a05f70c198e84252bea4d687e2b3db964",
+        "fix/desktop-issue-3077": "a08a3602744b36d022e2328f6b89d5d87518c408",
+        "fix/desktop-issue-3078": "85f2e88d75625e8c4537ae69239aebb2abf6ed11",
         "fix/seekdb-storage-compatibility": "bf9ed15137eb5beb9c751d588fa6af51644b3ef9",
-        "master": "f625fa803b3db6e7b4582d14f3719ed7c3d37117",
+        "master": "137a1c4582909425cdbe8151ffcbe707956ad316",
         "powermem_v1.0.0": "e080b2c6b72170dd71701c4dd1a061b570c7aff0",
         "release/v1.1.1": "82b05b6f9a1622e8edeaf4a1263f774d93666f59",
         "release/v1.1.5": "6a6b1bd06fa2888b3ce5e61a6b02ae32f144ad1c",
@@ -2203,6 +2207,6 @@
     "c5f1e0511195",
     "b8da9794343d"
   ],
-  "lastPublishAt": 1796558158484,
-  "lastPublishHash": "8726e1ab2189"
+  "lastPublishAt": 1796587542369,
+  "lastPublishHash": "6c5faa425574"
 }
