@@ -148,6 +148,7 @@
         "seek1177/worker-clock-domain": "8c110db3c69bfcab08fe9b95ff48fd08da40682a",
         "seek1401-dcl-lock-context-fix": "f79e645a8f03df90cbc3a9f82f212c96312a01e8",
         "seek-763-having-sqlancer-mismatch": "7ed3a295d5acfe3b6d9f04bb32ca6d0434ce0f25",
+        "sql2": "f965aecd0b66364bed5065557b6d168b6d2c347d",
         "test/seek-1478-tablet-memory-budget": "935ed052431bc67e83fdf8f07a66f9e0068f7ccf",
         "tmp/del-copt-nfs-map-20261129": "7810e648156534e9b80c320c648de5896d7e7bbe",
         "willlling/integer-column-range-warnings": "e0b76ea68ba89dfa5923805e275446c12d494912",
@@ -259,6 +260,7 @@
         "codex/readme-feishu-community-qr": "1a9cf4a7d81d0d6b68a62764673f41f2b479b972",
         "codex/release-1.6.0-candidate-gate": "e6020b564073ed1114ccb3dc6770bb159fb648b7",
         "codex/release-v1.5.0": "ecff5fcfc0af1e510149c06956c1abd4cab392d2",
+        "codex/release-v1.6.2": "58aa197989f729f373e39bd0b5c97f9163e2bcef",
         "codex/revert-pr-2872": "a2a4dd66ab4e30e0deed345c816c62da5a87663b",
         "codex/rfc-text-material-import": "ed3886ac6dea10a32dd8dc133adfbb44bd53565e",
         "codex/structured-profile-rfc": "2eac06804566c48ed8cc60654030fba7423121d7",
@@ -279,13 +281,13 @@
         "dev_1.2.0_0420": "0719b52272a8d2b0b1b1e23cf458294252ae1d7a",
         "docs/rfc-1614-remove-internal-requirement-link": "d9264c911f36079f3da048d38295b83af5893e6c",
         "feat/desktop-model-settings-2818": "226b782b66aaf8eb6d06917b026277555ac9a0e6",
-        "feat/kb-retrieval-optimization": "2438686e8f98ff119b82002409dc5f7f840ebd2b",
+        "feat/kb-retrieval-optimization": "a1d7801cbd6166c3e12cf68fd21354dfb86c5bfa",
         "feat/pc-mate-feishu-reply-fixes": "77f3d178bf9e078fb3683b1eb3fa300632da83e9",
         "fix/desktop-issue-3019": "0f6f565a05f70c198e84252bea4d687e2b3db964",
         "fix/desktop-issue-3077": "a08a3602744b36d022e2328f6b89d5d87518c408",
         "fix/desktop-issue-3078": "85f2e88d75625e8c4537ae69239aebb2abf6ed11",
         "fix/seekdb-storage-compatibility": "bf9ed15137eb5beb9c751d588fa6af51644b3ef9",
-        "master": "c5c4707169de1e911f73c02439352013e5195242",
+        "master": "e1dc57bde66153fafbeebc4c35c0cb0e83f840df",
         "powermem_v1.0.0": "e080b2c6b72170dd71701c4dd1a061b570c7aff0",
         "release/v1.1.1": "82b05b6f9a1622e8edeaf4a1263f774d93666f59",
         "release/v1.1.5": "6a6b1bd06fa2888b3ce5e61a6b02ae32f144ad1c",
@@ -321,6 +323,7 @@
         "v0.1.0": "55616dca56eee0eced97ce0a6315be6bf8c4f95c",
         "v0.0.2": "17f0369aa720f92a95b8777bf272974c56234ea8",
         "v0.0.1": "ce14647fbb1c65dca5d1c290bfb9d6af9ef8053d",
+        "powercontext-v1.6.2": "e1dc57bde66153fafbeebc4c35c0cb0e83f840df",
         "powercontext-v1.6.1": "25f300ad0f87fe2e2c7d1a500f1dddce042dc9b3",
         "powercontext-v1.6.0": "5eb3f92fccbf91ed652692ce63256fb305b1ef48",
         "powercontext-v1.5.2": "ad0d02061eee0e9fee38c202b60f421216b06dd9",
@@ -2205,6 +2208,6 @@
     "c5f1e0511195",
     "b8da9794343d"
   ],
-  "lastPublishAt": 1796641627560,
-  "lastPublishHash": "dca7a091088e"
+  "lastPublishAt": 1796689920915,
+  "lastPublishHash": "cec0115f1ce7"
 }
