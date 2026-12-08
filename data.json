@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": 1796728697811,
-  "lastCheckAt": 1796728697811,
-  "nextCheckAt": 1796729597811,
+  "generatedAt": 1796769221389,
+  "lastCheckAt": 1796769221389,
+  "nextCheckAt": 1796770121389,
   "watch": {
     "repos": [
       "oceanbase/seekdb",
@@ -23,7 +23,7 @@
     {
       "name": "oceanbase/seekdb",
       "url": "https://github.com/oceanbase/seekdb",
-      "branchCount": 158,
+      "branchCount": 159,
       "tagCount": 10,
       "branches": [
         {
@@ -45,11 +45,6 @@
           "name": "2026-competition-round2",
           "sha": "f4d4e26653af823a7601668802f80e374ad6643c",
           "url": "https://github.com/oceanbase/seekdb/tree/2026-competition-round2"
-        },
-        {
-          "name": "codex/fix-graph-windows-direction-macros-20261208",
-          "sha": "cb2cd63bc5b7f2754cf8f323bc0fb11109db8c42",
-          "url": "https://github.com/oceanbase/seekdb/tree/codex/fix-graph-windows-direction-macros-20261208"
         },
         {
           "name": "codex/fix-mvi-functional-lookup-rescan-20261208",
@@ -161,7 +156,7 @@
     {
       "name": "oceanbase/powercontext",
       "url": "https://github.com/oceanbase/powercontext",
-      "branchCount": 125,
+      "branchCount": 128,
       "tagCount": 39,
       "branches": [
         {
@@ -376,6 +371,18 @@
     }
   ],
   "events": [
+    {
+      "ts": "2026-12-08T22:33:34.305Z",
+      "kind": "branch_deleted",
+      "repo": "oceanbase/seekdb",
+      "branch": "codex/fix-graph-windows-direction-macros-20261208",
+      "sha": null,
+      "title": "oceanbase/seekdb 比赛相关分支被删除：codex/fix-graph-windows-direction-macros-20261208",
+      "url": "https://github.com/oceanbase/seekdb/branches",
+      "strong": false,
+      "score": 0,
+      "clone": null
+    },
     {
       "ts": "2026-12-08T11:18:16.874Z",
       "kind": "user_repo_new",
@@ -1322,18 +1329,6 @@
       "url": "https://github.com/oceanbase/seekdb/branches",
       "strong": false,
       "score": 0,
-      "clone": null
-    },
-    {
-      "ts": "2026-11-09T05:06:54.249Z",
-      "kind": "branch_update",
-      "repo": "oceanbase/seekdb",
-      "branch": "2026-competition-round2",
-      "sha": "c842a368c3394748d0499386c18f6b465242e141",
-      "title": "oceanbase/seekdb 分支 2026-competition-round2 更新",
-      "url": "https://github.com/oceanbase/seekdb/compare/c50c1d806e4ca9852c40f3d6cb38b25142972c89...c842a368c3394748d0499386c18f6b465242e141",
-      "strong": true,
-      "score": 10,
       "clone": null
     }
   ],
