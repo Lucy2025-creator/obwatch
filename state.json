@@ -18,6 +18,7 @@
         "agent/wentian-s-dev/03a6bf07e444": "f1b64143e0bbcec02fcf1de7aa15774f5dcecafa",
         "agent/zhang-fei/gh8-error-msg": "768f47020f6e9047112d94760e02bf92d628c75c",
         "android": "0d51eae34dd15714eda466fca0d3cc6d85154bac",
+        "catalog/ddl-publication": "ef4573ccf00e3518cf4b69be0f429176ccdca704",
         "ci/seek1530-release141-e671ef7a": "e671ef7a324c061cfdbed12a586055fbf2b68862",
         "codex/accept-legacy-seekdb-backup-options": "ce32645939bfff75badc1863d454126a2956fa09",
         "codex/accept-legacy-zstd-ddl": "90ddd2d5734a98ff1bd1d0b08602f9fd6cfea3c9",
@@ -28,6 +29,8 @@
         "codex/explain-exists-limit-272883": "1de1dc3c1564ec419896378286f1ebe6fa0c532f",
         "codex/explain-ifnull-param-272883": "4a38c71f94393e83c61981185e422f22135a345f",
         "codex/explain-simplify-guard-272883": "de03fcb1746a2e1a1b948cf4d52dbb0443f8661b",
+        "codex/fix-graph-windows-direction-macros-20261208": "cb2cd63bc5b7f2754cf8f323bc0fb11109db8c42",
+        "codex/fix-mvi-functional-lookup-rescan-20261208": "d7d8c84e6bfa3a76643d1167f0d33d3a333d9673",
         "codex/forward-local-deadlock-state": "5a12d21181a123e78d7b01dcf63bf9445ed07682",
         "codex/gate-seekdb-ci": "2772fcdfc59b3ae3015c2c96fb504508e144d87e",
         "codex/gh-9-embed-sql-cli": "b5b323fc117e9e612dc9a4f71f99f2a68952a675",
@@ -51,7 +54,8 @@
         "codex/remove-obd-mysqltest": "891cf39306fbe254949169c3bbc708d78152ee12",
         "codex/rpm-repack-20261112": "904617dd83ed550710b394481830383b8791cd8d",
         "codex/rust-expr-execution": "bb5aa8698432c361e86fe83c4afb96dfe1e07337",
-        "codex/rust-transaction-engine": "79120d5c1d05947dff9931c267b3c30c803e8fac",
+        "codex/rust-transaction-engine": "e3444b40d925944806c40525578f886ae2b425b2",
+        "codex/rust-transaction-engine-before-rebase-79120d5c1": "79120d5c1d05947dff9931c267b3c30c803e8fac",
         "codex/rust-vector-engine": "c548deb68510570b1132cc8ef9c1da5184c47bbf",
         "codex/seek589-product-kernel": "275a85972b9220391e12e54d8009eabb25c413a7",
         "codex/seek589-product-kernel-cms-v2": "60aa7d4c88de12f0b89a2bdc02f69a4affa6a193",
@@ -94,7 +98,7 @@
         "diagnostic/seek-1402-fixed-abort-eagain": "7622cb25da9490cdfd7283b49dea200bc2260f8e",
         "enable-seekdb-ci-workflow-dispatch": "1ad7dfd96b362d8ee72eda87c8b8cff0d0906ccf",
         "enhancement/ai-function": "e78d73e191eb06324413106eea5ac6a99d811862",
-        "enhancement-ai": "e2be295aaa1cdf6b6e162f77350900935c83b759",
+        "enhancement-ai": "d0859977ff7e41c9a4a65227e80752754419ee7f",
         "feat/embedded-mode": "599b5ff793ca26fb860c1ae6110bbf5602ca55a2",
         "feat/embedded-mode-1.3.0": "11bfd66be20ced65af8ea61d546aa43c750d07ee",
         "feat/table-functions-schema-free": "59592357b113d3469844595626624a0197374764",
@@ -133,8 +137,10 @@
         "gh-17-delete-unused-wait-event": "be4fdffc23d96b010ca76703042aa1594a1c970e",
         "harness/issue/2026052000116213423": "fe5df4468b5b0a92fc955295d429806ff3b718e8",
         "joint/sql-root-acceptance": "6db23bd2fbf83089fbb69bf12a36eb67f2bc27e0",
+        "joint/sql-root-entry": "d57e9245ad7c7b76bd9e005f92f76e903d0c8aad",
+        "joint/sql-root-retrieval-streaming": "749dc3896ce1814d6d177786113c529bb576b5ad",
         "master.bak": "b4c1b0655e70aa50f59f59a691dee602d6665954",
-        "master": "7e50f86ec900477f29a6e3be150e0594f6d74506",
+        "master": "9210dda498e927b0be7ca14fb64b65847553a3b6",
         "palf-rust-single-stream-macos-test": "0a65ce65cff3864b94134bba5a11b80d1f79cd30",
         "peg-mysqltest-dc35afd29": "dc35afd29fe13ebbd1605dd50806ca88d5106ceb",
         "peg-parser-mvp": "79c3abbc8f876bfbfc341fc2b9ffd6468fec62a3",
@@ -144,6 +150,7 @@
         "release/1.4.0": "bf450b4c8deb3c45d85efb1bd5f43e282d101914",
         "release/1.4.1": "5134733b0fd77ba5bc157209aa1c32120c2adcbe",
         "replayservice": "80b2a29b97f0c21ad1de5d68603e17b18cabba02",
+        "research/schema-publish-timing-20261208": "db4eb076e60d3a17dfaa85da29251c89fcb206bf",
         "rust-refractor": "e3c3439850139c59069ac4a16f22d8e8eea395a2",
         "seek1177/worker-clock-domain": "8c110db3c69bfcab08fe9b95ff48fd08da40682a",
         "seek1401-dcl-lock-context-fix": "f79e645a8f03df90cbc3a9f82f212c96312a01e8",
@@ -225,10 +232,10 @@
         "codex/docker-seekdb-default": "7f223dee4ac93ac832a7ebbd1112626af46d0654",
         "codex/dsh-claude-desktop-discovery": "56b19fef32aeb6b9b90027e8d0e24ce789a39f9b",
         "codex/dsh-companion-memory": "a62abae5324541eda39284daff7beb8c139ec9de",
-        "codex/dsh-handoff-claude-cli": "441cbbea09a83e77dc56a38898e91ca23fcba166",
+        "codex/dsh-handoff-claude-cli": "c5f0e2614ef152f88d0dbbe0d7b6a21bb0eb7883",
         "codex/dsh-handoff-codex-desktop": "84363fda1e0cf8c4cc0f0b7d3850b69eec07716d",
         "codex/dsh-handoff-host-wiring": "51f3b8fdfcdc438e8128b42a5a791bd45d8886ff",
-        "codex/dsh-handoff-preflight": "0f959d8594764c572db69f1a23ab5ebc325d69e3",
+        "codex/dsh-handoff-preflight": "081643cfd1220559fec292070d8dd43281e7fef0",
         "codex/dsh-handoff-workflow": "f3544d8e7fa61aa40ce7eef6d80848cd567f6474",
         "codex/dsh-panel-updates": "c5e4ec14e38051bd0c3c7a55421771294965cbbb",
         "codex/dsh-pet-dashboard-acceptance": "ba72ad6e6f020de2ce98d3f31dcc7a2bf793d728",
@@ -239,7 +246,7 @@
         "codex/fix-desktop-issue-2948": "511ec9d0a086bac5cfbc27afa263754ae7b85d18",
         "codex/fix-desktop-issue-2952": "fafef99cdf2f6ea660e7e5c141355fdd584908d4",
         "codex/fix-twine-metadata-check": "c1f70324720605c8471ab458a776c11e6f06d32c",
-        "codex/fix-windows-cli-startup": "88431897711c1a6daf644e4e48b9d1e090b97c3e",
+        "codex/fix-windows-cli-startup": "64094c577d93d70fe2a23c64174268a6376f7e56",
         "codex/harbor-shared-download-cache": "169ad491c8a48283fd4cfea51e009a6edb508294",
         "codex/issue-3080-space-picker-hardening": "5bb485c6cdc4d3a9424ac3103cd744f0a2c2057f",
         "codex/managed-ops-intel-candidate-20261122": "57bee628184dc3ae96ad22209405b137d80a80ed",
@@ -248,7 +255,8 @@
         "codex/ob-startup-probe-20261121": "8994649031bbdde27a7aafce72c699d221769b96",
         "codex/oceanbase-qps-optimization": "180eef6782e2fc11851af09c9188a18be43344f9",
         "codex/organization-dashboard": "4586787b67b2c437d69fedc61be457e723b96f28",
-        "codex/organization-server": "a49fbaf13972309040fa726350d1c4dae2e8e2ec",
+        "codex/organization-server": "5b97dc452c82bfe87b350e0e3f95c48a74e9c654",
+        "codex/pc-mate-feishu-conversations": "6db9c47b744a4131b3571f91671e2eb271e01e03",
         "codex/powercontext-ci-image-smoke": "b027a0bb92e163c777b56287057e8599b600d0c9",
         "codex/powercontext-ci-runner-smoke": "567117aec1bc66fcc5dee99c4c0e4686428234cb",
         "codex/powercontext-linux-ci": "b6bc64f8e50925437b44423a14ee54649b8e27b8",
@@ -269,25 +277,21 @@
         "codex/zcode-connection-diagnosis-20261121": "a82bbb42413b24dd74ad0c8f3b2b3e792fda87f5",
         "codex/1984-business-diagnostics": "2cee42753cec550874582161839c24efceaf8892",
         "codex/2084-native-service-verification": "35ed35cb2fbf2dc7ce6ae856b24f8c7718f18f1f",
-        "codex/2973-api-readiness": "9ea98e7d39f2d9bc7dce0b00ddeb072c172d389b",
         "codex/2985-seekdb-default-compression": "c0f7c88bc41bc72ec52fa58f6fd7afd4a4ff1dd1",
         "copilot/fix-acceptance-oceanbase-job": "270a5545feba02d05cb60505c1b280e6ab642648",
         "demo-2026": "0bac963f1e92e0ea570d4ee7a3b9d7dad4546bb2",
-        "dependabot/github_actions/actions/setup-node-7.2.0": "db3c7db3cfa04fc53043f946168b081bcd50653d",
-        "dependabot/github_actions/astral-sh/setup-uv-10.4.2": "6f86772083dabb0d1be2234dabf1fea4f0f58a85",
-        "dependabot/github_actions/jdx/mise-action-5.5.0": "126cfd119928c23c7aee2a45fce8bd88f17aaa46",
-        "dependabot/github_actions/softprops/action-gh-release-3.0.5": "29770b36b23799a65160ba7491d113ed45ea4760",
+        "dependabot/github_actions/astral-sh/setup-uv-10.4.2": "a1b8f46f2adc12de08ecaaa3f5c5944310b1c1e5",
         "dev_1.2.0": "d023991c4112238d0be80414a7e61015a4be46ba",
         "dev_1.2.0_0420": "0719b52272a8d2b0b1b1e23cf458294252ae1d7a",
         "docs/rfc-1614-remove-internal-requirement-link": "d9264c911f36079f3da048d38295b83af5893e6c",
-        "feat/desktop-model-settings-2818": "226b782b66aaf8eb6d06917b026277555ac9a0e6",
+        "feat/desktop-model-settings-2818": "64b7b154ee0393ea14376164ca12c0f7dbbd7e2c",
         "feat/kb-retrieval-optimization": "a1d7801cbd6166c3e12cf68fd21354dfb86c5bfa",
         "feat/pc-mate-feishu-reply-fixes": "77f3d178bf9e078fb3683b1eb3fa300632da83e9",
-        "fix/desktop-issue-3019": "0f6f565a05f70c198e84252bea4d687e2b3db964",
-        "fix/desktop-issue-3077": "a08a3602744b36d022e2328f6b89d5d87518c408",
-        "fix/desktop-issue-3078": "85f2e88d75625e8c4537ae69239aebb2abf6ed11",
+        "fix/desktop-issue-3019": "4c250c279fa8f266d79abec9cd856c9e21b0e7c3",
+        "fix/desktop-issue-3077": "39ac0a8af9f8d37197d47b052fe19ed7e6121daa",
+        "fix/desktop-issue-3078": "78275b2b667689d8797e6ad42accd407b32b3f3a",
         "fix/seekdb-storage-compatibility": "bf9ed15137eb5beb9c751d588fa6af51644b3ef9",
-        "master": "e1dc57bde66153fafbeebc4c35c0cb0e83f840df",
+        "master": "4922e8fe0352287d193490a8560d54b2c2e8b62b",
         "powermem_v1.0.0": "e080b2c6b72170dd71701c4dd1a061b570c7aff0",
         "release/v1.1.1": "82b05b6f9a1622e8edeaf4a1263f774d93666f59",
         "release/v1.1.5": "6a6b1bd06fa2888b3ce5e61a6b02ae32f144ad1c",
@@ -657,7 +661,8 @@
       "memcheck_rt",
       "cmd_helper",
       "console",
-      "cube-geometry"
+      "cube-geometry",
+      "arcade"
     ],
     "PsiACE": [
       "dohnuts",
@@ -691,77 +696,6 @@
     ]
   },
   "events": [
-    {
-      "id": "1e1e8c4d2dc3",
-      "ts": "2026-11-04T11:26:01.610Z",
-      "kind": "repo_new",
-      "repo": "oceanbase/seekdb-deps",
-      "title": "oceanbase 新建仓库 seekdb-deps",
-      "url": "https://github.com/oceanbase/seekdb-deps",
-      "created": "2026-11-04T09:45:07Z",
-      "desc": "",
-      "topic": {
-        "score": 0,
-        "strong": false,
-        "hits": []
-      },
-      "readme": "# seekdb-deps This repository contains third-party dependency sources and build files maintained for SeekDB. ## Scope Use this repository for dependency sources, build configuration, and patches maintained for SeekDB. For each dependency, r"
-    },
-    {
-      "id": "0444fa92605b",
-      "ts": "2026-11-07T19:05:24.691Z",
-      "kind": "user_repo_new",
-      "repo": "PsiACE/anylings",
-      "title": "PsiACE 新建仓库 anylings",
-      "url": "https://github.com/PsiACE/anylings",
-      "created": "2026-11-07T18:35:39Z",
-      "desc": "",
-      "topic": {
-        "score": 1,
-        "strong": false,
-        "hits": [
-          "benchmark"
-        ]
-      },
-      "readme": "> **Anylings** was forked from [ajaykumar4/cluster-template](https://github.com/ajaykumar4/cluster-template) at commit [`83e79b8bee6280fe36c7fae38b0718722f46335f`](https://github.com/ajaykumar4/cluster-template/commit/83e79b8bee6280fe36c7fa"
-    },
-    {
-      "id": "4bb5caabe336",
-      "ts": "2026-11-08T15:54:50.367Z",
-      "kind": "branch_new",
-      "repo": "oceanbase/seekdb",
-      "branch": "codex/zstd-sys-migration-20261104",
-      "sha": "46f041e87659793aa2c108bdd016392513d5cb76",
-      "title": "oceanbase/seekdb 新分支 codex/zstd-sys-migration-20261104",
-      "url": "https://github.com/oceanbase/seekdb/tree/codex/zstd-sys-migration-20261104",
-      "topic": {
-        "score": 1,
-        "strong": false,
-        "hits": [
-          "2026"
-        ]
-      },
-      "readme": ""
-    },
-    {
-      "id": "49cecbb6b154",
-      "ts": "2026-11-08T20:15:13.864Z",
-      "kind": "branch_update",
-      "repo": "oceanbase/seekdb",
-      "branch": "codex/zstd-sys-migration-20261104",
-      "sha": "0d057d63b6d3e011265aa9a00c9369a7c0146656",
-      "prevSha": "46f041e87659793aa2c108bdd016392513d5cb76",
-      "title": "oceanbase/seekdb 分支 codex/zstd-sys-migration-20261104 更新",
-      "url": "https://github.com/oceanbase/seekdb/compare/46f041e87659793aa2c108bdd016392513d5cb76...0d057d63b6d3e011265aa9a00c9369a7c0146656",
-      "topic": {
-        "score": 1,
-        "strong": false,
-        "hits": [
-          "2026"
-        ]
-      },
-      "readme": ""
-    },
     {
       "id": "040f68d8969b",
       "ts": "2026-11-09T05:06:54.249Z",
@@ -2123,6 +2057,79 @@
         "hits": []
       },
       "readme": ""
+    },
+    {
+      "id": "8b4603224ca7",
+      "ts": "2026-12-08T11:18:11.456Z",
+      "kind": "branch_new",
+      "repo": "oceanbase/seekdb",
+      "branch": "codex/fix-graph-windows-direction-macros-20261208",
+      "sha": "cb2cd63bc5b7f2754cf8f323bc0fb11109db8c42",
+      "title": "oceanbase/seekdb 新分支 codex/fix-graph-windows-direction-macros-20261208",
+      "url": "https://github.com/oceanbase/seekdb/tree/codex/fix-graph-windows-direction-macros-20261208",
+      "topic": {
+        "score": 1,
+        "strong": false,
+        "hits": [
+          "2026"
+        ]
+      },
+      "readme": ""
+    },
+    {
+      "id": "564fc05ceb8b",
+      "ts": "2026-12-08T11:18:11.456Z",
+      "kind": "branch_new",
+      "repo": "oceanbase/seekdb",
+      "branch": "codex/fix-mvi-functional-lookup-rescan-20261208",
+      "sha": "d7d8c84e6bfa3a76643d1167f0d33d3a333d9673",
+      "title": "oceanbase/seekdb 新分支 codex/fix-mvi-functional-lookup-rescan-20261208",
+      "url": "https://github.com/oceanbase/seekdb/tree/codex/fix-mvi-functional-lookup-rescan-20261208",
+      "topic": {
+        "score": 1,
+        "strong": false,
+        "hits": [
+          "2026"
+        ]
+      },
+      "readme": ""
+    },
+    {
+      "id": "4368c61a4e42",
+      "ts": "2026-12-08T11:18:11.457Z",
+      "kind": "branch_new",
+      "repo": "oceanbase/seekdb",
+      "branch": "research/schema-publish-timing-20261208",
+      "sha": "db4eb076e60d3a17dfaa85da29251c89fcb206bf",
+      "title": "oceanbase/seekdb 新分支 research/schema-publish-timing-20261208",
+      "url": "https://github.com/oceanbase/seekdb/tree/research/schema-publish-timing-20261208",
+      "topic": {
+        "score": 1,
+        "strong": false,
+        "hits": [
+          "2026"
+        ]
+      },
+      "readme": ""
+    },
+    {
+      "id": "a038a6f24d7b",
+      "ts": "2026-12-08T11:18:16.874Z",
+      "kind": "user_repo_new",
+      "repo": "hnwyllmm/arcade",
+      "title": "hnwyllmm 新建仓库 arcade",
+      "url": "https://github.com/hnwyllmm/arcade",
+      "created": "2026-12-08T09:39:26Z",
+      "desc": "",
+      "topic": {
+        "score": 3,
+        "strong": false,
+        "hits": [
+          "(题目|赛道|方向)",
+          "(final|qualifier)"
+        ]
+      },
+      "readme": "# 夜航街机厅 在浏览器中离线玩街机和经典主机游戏。网页自带 5 个 WebAssembly 模拟核心，游戏文件由你在本机选择。 ## 下载游玩 1. [下载离线包 local-arcade.zip](https://github.com/hnwyllmm/arcade/raw/refs/heads/main/local-arcade.zip)，解压播放器。 2. 用较新版本的桌面 Chrome、Edge 或 Firefox 打开 `arcade.html`。如果浏览器限制本"
     }
   ],
   "seen": [
@@ -2206,8 +2213,12 @@
     "989e244bdda4",
     "31ea9148bd6d",
     "c5f1e0511195",
-    "b8da9794343d"
+    "b8da9794343d",
+    "8b4603224ca7",
+    "564fc05ceb8b",
+    "4368c61a4e42",
+    "a038a6f24d7b"
   ],
-  "lastPublishAt": 1796689920915,
-  "lastPublishHash": "cec0115f1ce7"
+  "lastPublishAt": 1796728697811,
+  "lastPublishHash": "cff6dc464ad1"
 }

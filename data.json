@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": 1796689920914,
-  "lastCheckAt": 1796689920914,
-  "nextCheckAt": 1796690820914,
+  "generatedAt": 1796728697811,
+  "lastCheckAt": 1796728697811,
+  "nextCheckAt": 1796729597811,
   "watch": {
     "repos": [
       "oceanbase/seekdb",
@@ -23,7 +23,7 @@
     {
       "name": "oceanbase/seekdb",
       "url": "https://github.com/oceanbase/seekdb",
-      "branchCount": 151,
+      "branchCount": 158,
       "tagCount": 10,
       "branches": [
         {
@@ -45,6 +45,16 @@
           "name": "2026-competition-round2",
           "sha": "f4d4e26653af823a7601668802f80e374ad6643c",
           "url": "https://github.com/oceanbase/seekdb/tree/2026-competition-round2"
+        },
+        {
+          "name": "codex/fix-graph-windows-direction-macros-20261208",
+          "sha": "cb2cd63bc5b7f2754cf8f323bc0fb11109db8c42",
+          "url": "https://github.com/oceanbase/seekdb/tree/codex/fix-graph-windows-direction-macros-20261208"
+        },
+        {
+          "name": "codex/fix-mvi-functional-lookup-rescan-20261208",
+          "sha": "d7d8c84e6bfa3a76643d1167f0d33d3a333d9673",
+          "url": "https://github.com/oceanbase/seekdb/tree/codex/fix-mvi-functional-lookup-rescan-20261208"
         },
         {
           "name": "codex/ios-package-20261113",
@@ -137,6 +147,11 @@
           "url": "https://github.com/oceanbase/seekdb/tree/harness/issue/2026052000116213423"
         },
         {
+          "name": "research/schema-publish-timing-20261208",
+          "sha": "db4eb076e60d3a17dfaa85da29251c89fcb206bf",
+          "url": "https://github.com/oceanbase/seekdb/tree/research/schema-publish-timing-20261208"
+        },
+        {
           "name": "tmp/del-copt-nfs-map-20261129",
           "sha": "7810e648156534e9b80c320c648de5896d7e7bbe",
           "url": "https://github.com/oceanbase/seekdb/tree/tmp/del-copt-nfs-map-20261129"
@@ -146,7 +161,7 @@
     {
       "name": "oceanbase/powercontext",
       "url": "https://github.com/oceanbase/powercontext",
-      "branchCount": 128,
+      "branchCount": 125,
       "tagCount": 39,
       "branches": [
         {
@@ -361,6 +376,54 @@
     }
   ],
   "events": [
+    {
+      "ts": "2026-12-08T11:18:16.874Z",
+      "kind": "user_repo_new",
+      "repo": "hnwyllmm/arcade",
+      "branch": null,
+      "sha": null,
+      "title": "hnwyllmm 新建仓库 arcade",
+      "url": "https://github.com/hnwyllmm/arcade",
+      "strong": false,
+      "score": 3,
+      "clone": null
+    },
+    {
+      "ts": "2026-12-08T11:18:11.457Z",
+      "kind": "branch_new",
+      "repo": "oceanbase/seekdb",
+      "branch": "research/schema-publish-timing-20261208",
+      "sha": "db4eb076e60d3a17dfaa85da29251c89fcb206bf",
+      "title": "oceanbase/seekdb 新分支 research/schema-publish-timing-20261208",
+      "url": "https://github.com/oceanbase/seekdb/tree/research/schema-publish-timing-20261208",
+      "strong": false,
+      "score": 1,
+      "clone": null
+    },
+    {
+      "ts": "2026-12-08T11:18:11.456Z",
+      "kind": "branch_new",
+      "repo": "oceanbase/seekdb",
+      "branch": "codex/fix-mvi-functional-lookup-rescan-20261208",
+      "sha": "d7d8c84e6bfa3a76643d1167f0d33d3a333d9673",
+      "title": "oceanbase/seekdb 新分支 codex/fix-mvi-functional-lookup-rescan-20261208",
+      "url": "https://github.com/oceanbase/seekdb/tree/codex/fix-mvi-functional-lookup-rescan-20261208",
+      "strong": false,
+      "score": 1,
+      "clone": null
+    },
+    {
+      "ts": "2026-12-08T11:18:11.456Z",
+      "kind": "branch_new",
+      "repo": "oceanbase/seekdb",
+      "branch": "codex/fix-graph-windows-direction-macros-20261208",
+      "sha": "cb2cd63bc5b7f2754cf8f323bc0fb11109db8c42",
+      "title": "oceanbase/seekdb 新分支 codex/fix-graph-windows-direction-macros-20261208",
+      "url": "https://github.com/oceanbase/seekdb/tree/codex/fix-graph-windows-direction-macros-20261208",
+      "strong": false,
+      "score": 1,
+      "clone": null
+    },
     {
       "ts": "2026-12-06T03:00:59.400Z",
       "kind": "user_repo_new",
@@ -1271,54 +1334,6 @@
       "url": "https://github.com/oceanbase/seekdb/compare/c50c1d806e4ca9852c40f3d6cb38b25142972c89...c842a368c3394748d0499386c18f6b465242e141",
       "strong": true,
       "score": 10,
-      "clone": null
-    },
-    {
-      "ts": "2026-11-08T20:15:13.864Z",
-      "kind": "branch_update",
-      "repo": "oceanbase/seekdb",
-      "branch": "codex/zstd-sys-migration-20261104",
-      "sha": "0d057d63b6d3e011265aa9a00c9369a7c0146656",
-      "title": "oceanbase/seekdb 分支 codex/zstd-sys-migration-20261104 更新",
-      "url": "https://github.com/oceanbase/seekdb/compare/46f041e87659793aa2c108bdd016392513d5cb76...0d057d63b6d3e011265aa9a00c9369a7c0146656",
-      "strong": false,
-      "score": 1,
-      "clone": null
-    },
-    {
-      "ts": "2026-11-08T15:54:50.367Z",
-      "kind": "branch_new",
-      "repo": "oceanbase/seekdb",
-      "branch": "codex/zstd-sys-migration-20261104",
-      "sha": "46f041e87659793aa2c108bdd016392513d5cb76",
-      "title": "oceanbase/seekdb 新分支 codex/zstd-sys-migration-20261104",
-      "url": "https://github.com/oceanbase/seekdb/tree/codex/zstd-sys-migration-20261104",
-      "strong": false,
-      "score": 1,
-      "clone": null
-    },
-    {
-      "ts": "2026-11-07T19:05:24.691Z",
-      "kind": "user_repo_new",
-      "repo": "PsiACE/anylings",
-      "branch": null,
-      "sha": null,
-      "title": "PsiACE 新建仓库 anylings",
-      "url": "https://github.com/PsiACE/anylings",
-      "strong": false,
-      "score": 1,
-      "clone": null
-    },
-    {
-      "ts": "2026-11-04T11:26:01.610Z",
-      "kind": "repo_new",
-      "repo": "oceanbase/seekdb-deps",
-      "branch": null,
-      "sha": null,
-      "title": "oceanbase 新建仓库 seekdb-deps",
-      "url": "https://github.com/oceanbase/seekdb-deps",
-      "strong": false,
-      "score": 0,
       "clone": null
     }
   ],
