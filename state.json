@@ -22,6 +22,7 @@
         "ci/seek1530-release141-e671ef7a": "e671ef7a324c061cfdbed12a586055fbf2b68862",
         "codex/accept-legacy-seekdb-backup-options": "ce32645939bfff75badc1863d454126a2956fa09",
         "codex/accept-legacy-zstd-ddl": "90ddd2d5734a98ff1bd1d0b08602f9fd6cfea3c9",
+        "codex/backup-rust-transaction-engine-20261209": "a9867d561ab3a1e690427d1656353b0a117bc47c",
         "codex/dify-vector-memory-compat": "ebb42e4304f82c6bd46486d28b4aa5c5cf0f3cc5",
         "codex/explain-date-pruning-272883": "f5f532b13b97166f3dd63b6885229dee987c1503",
         "codex/explain-decimal-pruning-272883": "f63021c601c925153f15c319293fcc58daca9fc1",
@@ -29,7 +30,6 @@
         "codex/explain-exists-limit-272883": "1de1dc3c1564ec419896378286f1ebe6fa0c532f",
         "codex/explain-ifnull-param-272883": "4a38c71f94393e83c61981185e422f22135a345f",
         "codex/explain-simplify-guard-272883": "de03fcb1746a2e1a1b948cf4d52dbb0443f8661b",
-        "codex/fix-mvi-functional-lookup-rescan-20261208": "d7d8c84e6bfa3a76643d1167f0d33d3a333d9673",
         "codex/forward-local-deadlock-state": "5a12d21181a123e78d7b01dcf63bf9445ed07682",
         "codex/gate-seekdb-ci": "2772fcdfc59b3ae3015c2c96fb504508e144d87e",
         "codex/gh-9-embed-sql-cli": "b5b323fc117e9e612dc9a4f71f99f2a68952a675",
@@ -101,7 +101,7 @@
         "feat/embedded-mode": "599b5ff793ca26fb860c1ae6110bbf5602ca55a2",
         "feat/embedded-mode-1.3.0": "11bfd66be20ced65af8ea61d546aa43c750d07ee",
         "feat/table-functions-schema-free": "59592357b113d3469844595626624a0197374764",
-        "feature/file-sql-peg": "313a5006fd67080b25b811750725c1e098914628",
+        "feature/ai-columns-from-master": "e97ae369a1173ca6d4232d7c946b8484c4317ff4",
         "feature/optimize-wasm": "bfdb5900d4f73792f45358885e752b2803a9cd02",
         "feature/plugin": "ae13fa0ec11a037a793dbf892787348e05c9ca22",
         "feature/rust": "8357e72516c8aa32468e91f1978ce73ca92d2069",
@@ -141,7 +141,7 @@
         "joint/sql-root-retrieval-streaming": "749dc3896ce1814d6d177786113c529bb576b5ad",
         "joint/sql-sysbench-foundation": "90062ad794e88af4541bed0819bb1628da047bfb",
         "master.bak": "b4c1b0655e70aa50f59f59a691dee602d6665954",
-        "master": "0cacb728a93f5937e3187939d20105b7b5f0c5e6",
+        "master": "1e649b0580c37e96baf71afa91ac95e8e8495278",
         "palf-rust-single-stream-macos-test": "0a65ce65cff3864b94134bba5a11b80d1f79cd30",
         "peg-mysqltest-dc35afd29": "dc35afd29fe13ebbd1605dd50806ca88d5106ceb",
         "peg-parser-mvp": "79c3abbc8f876bfbfc341fc2b9ffd6468fec62a3",
@@ -156,6 +156,7 @@
         "seek1177/worker-clock-domain": "8c110db3c69bfcab08fe9b95ff48fd08da40682a",
         "seek1401-dcl-lock-context-fix": "f79e645a8f03df90cbc3a9f82f212c96312a01e8",
         "seek-763-having-sqlancer-mismatch": "7ed3a295d5acfe3b6d9f04bb32ca6d0434ce0f25",
+        "seekrust": "d68634e12cd673005f62d8ca4c39aa7782abee0b",
         "sql2": "f965aecd0b66364bed5065557b6d168b6d2c347d",
         "test/seek-1478-tablet-memory-budget": "935ed052431bc67e83fdf8f07a66f9e0068f7ccf",
         "tmp/del-copt-nfs-map-20261129": "7810e648156534e9b80c320c648de5896d7e7bbe",
@@ -286,7 +287,10 @@
         "dev_1.2.0": "d023991c4112238d0be80414a7e61015a4be46ba",
         "dev_1.2.0_0420": "0719b52272a8d2b0b1b1e23cf458294252ae1d7a",
         "docs/rfc-1614-remove-internal-requirement-link": "d9264c911f36079f3da048d38295b83af5893e6c",
+        "feat/desktop-create-rename-space-3150": "33deaee1defdd8f71a4e2fbf9398c1627c133c26",
+        "feat/desktop-edit-forget-memory-3151": "c8cb9185feee46ca3b5090e62af26e2f5f28f6de",
         "feat/desktop-model-settings-2818": "370477aef45103fbe1d357fa9aca4e1c98f47119",
+        "feat/desktop-progressive-diagnostics-3154": "687e606e601537f945ac17b6df6e303fb5364c0d",
         "feat/desktop-remove-compatibility-table-2938": "13e95157fc1df76c9c1a448d9a6637e8cff2c902",
         "feat/kb-retrieval-optimization": "735311dce1a08d3e66080b0482c8aeaff3fa1e64",
         "feat/pc-mate-feishu-reply-fixes": "77f3d178bf9e078fb3683b1eb3fa300632da83e9",
@@ -295,7 +299,11 @@
         "fix/desktop-issue-3077": "39ac0a8af9f8d37197d47b052fe19ed7e6121daa",
         "fix/desktop-issue-3078": "78275b2b667689d8797e6ad42accd407b32b3f3a",
         "fix/seekdb-storage-compatibility": "bf9ed15137eb5beb9c751d588fa6af51644b3ef9",
-        "master": "03b98981837aaf5e5261d043149309b67de5919f",
+        "master": "e1094960fe5ce95f086ed6cb4098585fff3c9f8a",
+        "perf/authz-audit-batching-and-dedup": "f3ebae15cc34b39349cf3b9289b9b82b5e6d9ef5",
+        "perf/persistence-and-search-hotpaths": "72071d68545d19572772139b67e33d3116a561dc",
+        "perf/runtime-lazy-imports-and-workers": "531aa75b1b6e2b90a463e51945dcf40e4641dcaa",
+        "perf/shared-embedding-batching": "f010e90968f2b61c53685a5fc164c3c2578ee087",
         "powermem_v1.0.0": "e080b2c6b72170dd71701c4dd1a061b570c7aff0",
         "release/v1.1.1": "82b05b6f9a1622e8edeaf4a1263f774d93666f59",
         "release/v1.1.5": "6a6b1bd06fa2888b3ce5e61a6b02ae32f144ad1c",
@@ -700,37 +708,6 @@
     ]
   },
   "events": [
-    {
-      "id": "3b2d3baa08f0",
-      "ts": "2026-11-09T05:06:54.249Z",
-      "kind": "branch_deleted",
-      "repo": "oceanbase/seekdb",
-      "branch": "codex/zstd-sys-migration-20261104",
-      "title": "oceanbase/seekdb 比赛相关分支被删除：codex/zstd-sys-migration-20261104",
-      "url": "https://github.com/oceanbase/seekdb/branches",
-      "readme": ""
-    },
-    {
-      "id": "b81aa838fffc",
-      "ts": "2026-11-09T13:55:25.522Z",
-      "kind": "branch_update",
-      "repo": "oceanbase/seekdb",
-      "branch": "2026-competition-round2",
-      "sha": "9f6df2ba5acf871376e22b64a3d0724e4b575044",
-      "prevSha": "c842a368c3394748d0499386c18f6b465242e141",
-      "title": "oceanbase/seekdb 分支 2026-competition-round2 更新",
-      "url": "https://github.com/oceanbase/seekdb/compare/c842a368c3394748d0499386c18f6b465242e141...9f6df2ba5acf871376e22b64a3d0724e4b575044",
-      "topic": {
-        "score": 10,
-        "strong": true,
-        "hits": [
-          "competition",
-          "2026",
-          "分支名含赛事词"
-        ]
-      },
-      "readme": ""
-    },
     {
       "id": "d08344012b30",
       "ts": "2026-11-09T13:55:25.522Z",
@@ -2123,6 +2100,34 @@
       "title": "oceanbase/seekdb 比赛相关分支被删除：codex/fix-graph-windows-direction-macros-20261208",
       "url": "https://github.com/oceanbase/seekdb/branches",
       "readme": ""
+    },
+    {
+      "id": "78b4f3fb4b85",
+      "ts": "2026-12-09T07:10:49.563Z",
+      "kind": "branch_new",
+      "repo": "oceanbase/seekdb",
+      "branch": "codex/backup-rust-transaction-engine-20261209",
+      "sha": "a9867d561ab3a1e690427d1656353b0a117bc47c",
+      "title": "oceanbase/seekdb 新分支 codex/backup-rust-transaction-engine-20261209",
+      "url": "https://github.com/oceanbase/seekdb/tree/codex/backup-rust-transaction-engine-20261209",
+      "topic": {
+        "score": 1,
+        "strong": false,
+        "hits": [
+          "2026"
+        ]
+      },
+      "readme": ""
+    },
+    {
+      "id": "1814e1b2bdf1",
+      "ts": "2026-12-09T07:10:49.564Z",
+      "kind": "branch_deleted",
+      "repo": "oceanbase/seekdb",
+      "branch": "codex/fix-mvi-functional-lookup-rescan-20261208",
+      "title": "oceanbase/seekdb 比赛相关分支被删除：codex/fix-mvi-functional-lookup-rescan-20261208",
+      "url": "https://github.com/oceanbase/seekdb/branches",
+      "readme": ""
     }
   ],
   "seen": [
@@ -2211,8 +2216,10 @@
     "564fc05ceb8b",
     "4368c61a4e42",
     "a038a6f24d7b",
-    "b7a875493920"
+    "b7a875493920",
+    "78b4f3fb4b85",
+    "1814e1b2bdf1"
   ],
-  "lastPublishAt": 1796769221390,
-  "lastPublishHash": "4a211b28eece"
+  "lastPublishAt": 1796800255272,
+  "lastPublishHash": "551b69a2866a"
 }

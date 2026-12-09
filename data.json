@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": 1796769221389,
-  "lastCheckAt": 1796769221389,
-  "nextCheckAt": 1796770121389,
+  "generatedAt": 1796800255272,
+  "lastCheckAt": 1796800255272,
+  "nextCheckAt": 1796801155272,
   "watch": {
     "repos": [
       "oceanbase/seekdb",
@@ -23,7 +23,7 @@
     {
       "name": "oceanbase/seekdb",
       "url": "https://github.com/oceanbase/seekdb",
-      "branchCount": 159,
+      "branchCount": 160,
       "tagCount": 10,
       "branches": [
         {
@@ -47,9 +47,9 @@
           "url": "https://github.com/oceanbase/seekdb/tree/2026-competition-round2"
         },
         {
-          "name": "codex/fix-mvi-functional-lookup-rescan-20261208",
-          "sha": "d7d8c84e6bfa3a76643d1167f0d33d3a333d9673",
-          "url": "https://github.com/oceanbase/seekdb/tree/codex/fix-mvi-functional-lookup-rescan-20261208"
+          "name": "codex/backup-rust-transaction-engine-20261209",
+          "sha": "a9867d561ab3a1e690427d1656353b0a117bc47c",
+          "url": "https://github.com/oceanbase/seekdb/tree/codex/backup-rust-transaction-engine-20261209"
         },
         {
           "name": "codex/ios-package-20261113",
@@ -156,7 +156,7 @@
     {
       "name": "oceanbase/powercontext",
       "url": "https://github.com/oceanbase/powercontext",
-      "branchCount": 128,
+      "branchCount": 135,
       "tagCount": 39,
       "branches": [
         {
@@ -371,6 +371,30 @@
     }
   ],
   "events": [
+    {
+      "ts": "2026-12-09T07:10:49.564Z",
+      "kind": "branch_deleted",
+      "repo": "oceanbase/seekdb",
+      "branch": "codex/fix-mvi-functional-lookup-rescan-20261208",
+      "sha": null,
+      "title": "oceanbase/seekdb 比赛相关分支被删除：codex/fix-mvi-functional-lookup-rescan-20261208",
+      "url": "https://github.com/oceanbase/seekdb/branches",
+      "strong": false,
+      "score": 0,
+      "clone": null
+    },
+    {
+      "ts": "2026-12-09T07:10:49.563Z",
+      "kind": "branch_new",
+      "repo": "oceanbase/seekdb",
+      "branch": "codex/backup-rust-transaction-engine-20261209",
+      "sha": "a9867d561ab3a1e690427d1656353b0a117bc47c",
+      "title": "oceanbase/seekdb 新分支 codex/backup-rust-transaction-engine-20261209",
+      "url": "https://github.com/oceanbase/seekdb/tree/codex/backup-rust-transaction-engine-20261209",
+      "strong": false,
+      "score": 1,
+      "clone": null
+    },
     {
       "ts": "2026-12-08T22:33:34.305Z",
       "kind": "branch_deleted",
@@ -1305,30 +1329,6 @@
       "url": "https://github.com/oceanbase/seekdb/tree/codex/seek1243-diagnostic-20261105",
       "strong": false,
       "score": 1,
-      "clone": null
-    },
-    {
-      "ts": "2026-11-09T13:55:25.522Z",
-      "kind": "branch_update",
-      "repo": "oceanbase/seekdb",
-      "branch": "2026-competition-round2",
-      "sha": "9f6df2ba5acf871376e22b64a3d0724e4b575044",
-      "title": "oceanbase/seekdb 分支 2026-competition-round2 更新",
-      "url": "https://github.com/oceanbase/seekdb/compare/c842a368c3394748d0499386c18f6b465242e141...9f6df2ba5acf871376e22b64a3d0724e4b575044",
-      "strong": true,
-      "score": 10,
-      "clone": null
-    },
-    {
-      "ts": "2026-11-09T05:06:54.249Z",
-      "kind": "branch_deleted",
-      "repo": "oceanbase/seekdb",
-      "branch": "codex/zstd-sys-migration-20261104",
-      "sha": null,
-      "title": "oceanbase/seekdb 比赛相关分支被删除：codex/zstd-sys-migration-20261104",
-      "url": "https://github.com/oceanbase/seekdb/branches",
-      "strong": false,
-      "score": 0,
       "clone": null
     }
   ],
