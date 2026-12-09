@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": 1796800255272,
-  "lastCheckAt": 1796800255272,
-  "nextCheckAt": 1796801155272,
+  "generatedAt": 1796855320976,
+  "lastCheckAt": 1796855320976,
+  "nextCheckAt": 1796856220976,
   "watch": {
     "repos": [
       "oceanbase/seekdb",
@@ -23,7 +23,7 @@
     {
       "name": "oceanbase/seekdb",
       "url": "https://github.com/oceanbase/seekdb",
-      "branchCount": 160,
+      "branchCount": 163,
       "tagCount": 10,
       "branches": [
         {
@@ -156,7 +156,7 @@
     {
       "name": "oceanbase/powercontext",
       "url": "https://github.com/oceanbase/powercontext",
-      "branchCount": 135,
+      "branchCount": 136,
       "tagCount": 39,
       "branches": [
         {
@@ -300,6 +300,11 @@
           "url": "https://github.com/oceanbase/powercontext/tree/codex/ob-startup-probe-20261121"
         },
         {
+          "name": "codex/pc-mate-intent-tracking",
+          "sha": "ceb0e602a913c25120568fd5eb742267ad298dd5",
+          "url": "https://github.com/oceanbase/powercontext/tree/codex/pc-mate-intent-tracking"
+        },
+        {
           "name": "codex/windows-log-probe-20261121",
           "sha": "e623d1a9756fec2504a95897846fcad5f98f8998",
           "url": "https://github.com/oceanbase/powercontext/tree/codex/windows-log-probe-20261121"
@@ -371,6 +376,18 @@
     }
   ],
   "events": [
+    {
+      "ts": "2026-12-09T22:28:35.284Z",
+      "kind": "branch_new",
+      "repo": "oceanbase/powercontext",
+      "branch": "codex/pc-mate-intent-tracking",
+      "sha": "ceb0e602a913c25120568fd5eb742267ad298dd5",
+      "title": "oceanbase/powercontext 新分支 codex/pc-mate-intent-tracking",
+      "url": "https://github.com/oceanbase/powercontext/tree/codex/pc-mate-intent-tracking",
+      "strong": false,
+      "score": 1,
+      "clone": null
+    },
     {
       "ts": "2026-12-09T07:10:49.564Z",
       "kind": "branch_deleted",
@@ -1315,18 +1332,6 @@
       "sha": "f222109a7e275e74d7e66d4be9d43ee6b0ef0605",
       "title": "oceanbase/seekdb 分支 codex/seek1243-diagnostic-20261105 更新",
       "url": "https://github.com/oceanbase/seekdb/compare/8a10868b2f222a9605dd9415afb7aa6becf8c54a...f222109a7e275e74d7e66d4be9d43ee6b0ef0605",
-      "strong": false,
-      "score": 1,
-      "clone": null
-    },
-    {
-      "ts": "2026-11-09T13:55:25.522Z",
-      "kind": "branch_new",
-      "repo": "oceanbase/seekdb",
-      "branch": "codex/seek1243-diagnostic-20261105",
-      "sha": "8a10868b2f222a9605dd9415afb7aa6becf8c54a",
-      "title": "oceanbase/seekdb 新分支 codex/seek1243-diagnostic-20261105",
-      "url": "https://github.com/oceanbase/seekdb/tree/codex/seek1243-diagnostic-20261105",
       "strong": false,
       "score": 1,
       "clone": null
