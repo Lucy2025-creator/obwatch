@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": 1797128641733,
-  "lastCheckAt": 1797128641733,
-  "nextCheckAt": 1797129541733,
+  "generatedAt": 1797179355825,
+  "lastCheckAt": 1797179355825,
+  "nextCheckAt": 1797180255825,
   "watch": {
     "repos": [
       "oceanbase/seekdb",
@@ -156,7 +156,7 @@
     {
       "name": "oceanbase/powercontext",
       "url": "https://github.com/oceanbase/powercontext",
-      "branchCount": 119,
+      "branchCount": 120,
       "tagCount": 39,
       "branches": [
         {
@@ -376,6 +376,18 @@
     }
   ],
   "events": [
+    {
+      "ts": "2026-12-13T16:29:15.406Z",
+      "kind": "user_repo_new",
+      "repo": "hnwyllmm/ccrt",
+      "branch": null,
+      "sha": null,
+      "title": "hnwyllmm 新建仓库 ccrt",
+      "url": "https://github.com/hnwyllmm/ccrt",
+      "strong": false,
+      "score": 0,
+      "clone": null
+    },
     {
       "ts": "2026-12-09T22:28:35.284Z",
       "kind": "branch_new",
@@ -1322,18 +1334,6 @@
       "url": "https://github.com/oceanbase/seekdb/compare/9f6df2ba5acf871376e22b64a3d0724e4b575044...f4d4e26653af823a7601668802f80e374ad6643c",
       "strong": true,
       "score": 10,
-      "clone": null
-    },
-    {
-      "ts": "2026-11-09T23:19:07.373Z",
-      "kind": "branch_update",
-      "repo": "oceanbase/seekdb",
-      "branch": "codex/seek1243-diagnostic-20261105",
-      "sha": "f222109a7e275e74d7e66d4be9d43ee6b0ef0605",
-      "title": "oceanbase/seekdb 分支 codex/seek1243-diagnostic-20261105 更新",
-      "url": "https://github.com/oceanbase/seekdb/compare/8a10868b2f222a9605dd9415afb7aa6becf8c54a...f222109a7e275e74d7e66d4be9d43ee6b0ef0605",
-      "strong": false,
-      "score": 1,
       "clone": null
     }
   ],

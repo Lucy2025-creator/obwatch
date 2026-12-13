@@ -192,6 +192,7 @@
         "ci/public-content-check": "3650539c128966470c87bedd1ae9c287dd20f13f",
         "codex/artifact-upload-python-validation-20261121": "732f45038b6426a9337d88c6723c843388857f03",
         "codex/artifact-upload-validation-20261121": "d2eeda8d34d340616da749703da87f8d58029d17",
+        "codex/batch-atomic-verification": "3ad82fe37452231b369dc78bfc38ebe000ac87fb",
         "codex/cache-post-validation-20261121": "ac6c56615527dc134cb4c56dea2feea5da98ef21",
         "codex/ci-2658-cache-stability-20261120": "368de4ad97e7665828e8d4faade254dd1bf710d4",
         "codex/ci-action-archive-acceptance-20261120": "919589c40fe33f182e2ec23331de9f412e8a5b9c",
@@ -282,16 +283,16 @@
         "feat/desktop-model-settings-2818": "370477aef45103fbe1d357fa9aca4e1c98f47119",
         "feat/desktop-progressive-diagnostics-3154": "49396b82ccd6cc912954d4be3445625eafb4e8d7",
         "feat/desktop-remove-compatibility-table-2938": "b65eeb91463bc8829040a5946d16668519106794",
-        "feat/kb-retrieval-optimization": "8bb645dc9634ea70e5552d2be76a1c54bc8c05f8",
+        "feat/kb-retrieval-optimization": "987504bdbaa3657cfc301f64714f30434f2a30d5",
         "fix/desktop-issue-3063": "1469e9622b7c5c66892d20dbba1dd6821f427b99",
         "fix/seekdb-storage-compatibility": "bf9ed15137eb5beb9c751d588fa6af51644b3ef9",
         "fix/3207-domain-validation-error-classification": "edf4aab2992f1ce52a1e2af168da4ae3964c1217",
-        "master": "5947ab555a6d40fb6043264dd468d504a01884e9",
-        "perf/authz-audit-batching-and-dedup": "a00464109ed5369667b94cb36e26fed48b449cef",
-        "perf/persistence-and-search-hotpaths": "72071d68545d19572772139b67e33d3116a561dc",
-        "perf/runtime-lazy-imports-and-workers": "7b3b62c7dfb494001d8a3ce3637981a09ada574b",
-        "perf/shared-embedding-batching": "82e48c7ce809e4a519bc140f554179a544b3c43b",
-        "perf/sqlite-vec-no-numpy": "e189bd8bfa920989c2c059a5a3dab1021f3d9df6",
+        "master": "95e8664fcb365a2958b52670d6a3ffa39f304c29",
+        "perf/authz-audit-batching-and-dedup": "1ebccada46d71b20cb5dcd91a247e19beb1edaad",
+        "perf/persistence-and-search-hotpaths": "553f1d0845362d8fbdee6dd3e78ff08b120d61be",
+        "perf/runtime-lazy-imports-and-workers": "f28404229249ed5921270e2c0e95ef10bb4a46db",
+        "perf/shared-embedding-batching": "9ec29155605d07f15bb66bd8503d5e915b13fc81",
+        "perf/sqlite-vec-no-numpy": "3673c5cb58ddc034440b3c45ac5f14bbc4fe44ad",
         "perf/3207-skip-worker-atomic-projection-scan": "73cc2b4187261cbc501cd5f2f2a9db246c8b922c",
         "powermem_v1.0.0": "e080b2c6b72170dd71701c4dd1a061b570c7aff0",
         "release/v1.1.1": "82b05b6f9a1622e8edeaf4a1263f774d93666f59",
@@ -663,7 +664,8 @@
       "cmd_helper",
       "console",
       "cube-geometry",
-      "arcade"
+      "arcade",
+      "ccrt"
     ],
     "PsiACE": [
       "dohnuts",
@@ -697,25 +699,6 @@
     ]
   },
   "events": [
-    {
-      "id": "6afc71ae1c34",
-      "ts": "2026-11-09T23:19:07.373Z",
-      "kind": "branch_update",
-      "repo": "oceanbase/seekdb",
-      "branch": "codex/seek1243-diagnostic-20261105",
-      "sha": "f222109a7e275e74d7e66d4be9d43ee6b0ef0605",
-      "prevSha": "8a10868b2f222a9605dd9415afb7aa6becf8c54a",
-      "title": "oceanbase/seekdb 分支 codex/seek1243-diagnostic-20261105 更新",
-      "url": "https://github.com/oceanbase/seekdb/compare/8a10868b2f222a9605dd9415afb7aa6becf8c54a...f222109a7e275e74d7e66d4be9d43ee6b0ef0605",
-      "topic": {
-        "score": 1,
-        "strong": false,
-        "hits": [
-          "2026"
-        ]
-      },
-      "readme": ""
-    },
     {
       "id": "6142dd42b335",
       "ts": "2026-11-10T04:43:58.998Z",
@@ -2117,6 +2100,22 @@
         ]
       },
       "readme": ""
+    },
+    {
+      "id": "83c4596c4bb4",
+      "ts": "2026-12-13T16:29:15.406Z",
+      "kind": "user_repo_new",
+      "repo": "hnwyllmm/ccrt",
+      "title": "hnwyllmm 新建仓库 ccrt",
+      "url": "https://github.com/hnwyllmm/ccrt",
+      "created": "2026-12-13T10:05:14Z",
+      "desc": "",
+      "topic": {
+        "score": 0,
+        "strong": false,
+        "hits": []
+      },
+      "readme": "# 专注小岛 适合 8 岁左右儿童的家庭认知练习网页。包含星星搜寻、数字接力、红灯绿灯，以及有不计时示范和错题复盘的考试节奏演练。 ## 使用方法 - **离线使用**：下载 [focus-island-offline.html](focus-island-offline.html) 后，用电脑浏览器打开。 - **本地运行**：在项目目录运行 `python3 -m http.server 3000`，再访问 `http://localhost:3000/`。 - **重新"
     }
   ],
   "seen": [
@@ -2208,8 +2207,9 @@
     "b7a875493920",
     "78b4f3fb4b85",
     "1814e1b2bdf1",
-    "5b9f1b6de8f3"
+    "5b9f1b6de8f3",
+    "83c4596c4bb4"
   ],
-  "lastPublishAt": 1797128641734,
-  "lastPublishHash": "23ed80b4cf61"
+  "lastPublishAt": 1797179355825,
+  "lastPublishHash": "d4cecee9a36a"
 }
