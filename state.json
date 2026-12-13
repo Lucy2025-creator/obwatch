@@ -161,7 +161,7 @@
         "seek1177/worker-clock-domain": "8c110db3c69bfcab08fe9b95ff48fd08da40682a",
         "seek1401-dcl-lock-context-fix": "f79e645a8f03df90cbc3a9f82f212c96312a01e8",
         "seek-763-having-sqlancer-mismatch": "7ed3a295d5acfe3b6d9f04bb32ca6d0434ce0f25",
-        "seekrust": "574b6614b920786284176fd5b2aaacd16c9e69ef",
+        "seekrust": "f7f05c2a62ac664ba27ea7840ed820a18441a67b",
         "sql2": "f965aecd0b66364bed5065557b6d168b6d2c347d",
         "test/seek-1478-tablet-memory-budget": "935ed052431bc67e83fdf8f07a66f9e0068f7ccf",
         "tmp/del-copt-nfs-map-20261129": "7810e648156534e9b80c320c648de5896d7e7bbe",
@@ -282,11 +282,11 @@
         "feat/desktop-model-settings-2818": "370477aef45103fbe1d357fa9aca4e1c98f47119",
         "feat/desktop-progressive-diagnostics-3154": "49396b82ccd6cc912954d4be3445625eafb4e8d7",
         "feat/desktop-remove-compatibility-table-2938": "b65eeb91463bc8829040a5946d16668519106794",
-        "feat/kb-retrieval-optimization": "bc7d2ccfe906a6309ebd1ed1fb80941e95d67ced",
+        "feat/kb-retrieval-optimization": "8bb645dc9634ea70e5552d2be76a1c54bc8c05f8",
         "fix/desktop-issue-3063": "1469e9622b7c5c66892d20dbba1dd6821f427b99",
         "fix/seekdb-storage-compatibility": "bf9ed15137eb5beb9c751d588fa6af51644b3ef9",
-        "fix/3207-domain-validation-error-classification": "eb4567f7abc718d52e545db39d3683e18725149b",
-        "master": "7c59c70bb2323ce0b4166dc9232c1ac3b10b3e9c",
+        "fix/3207-domain-validation-error-classification": "edf4aab2992f1ce52a1e2af168da4ae3964c1217",
+        "master": "5947ab555a6d40fb6043264dd468d504a01884e9",
         "perf/authz-audit-batching-and-dedup": "a00464109ed5369667b94cb36e26fed48b449cef",
         "perf/persistence-and-search-hotpaths": "72071d68545d19572772139b67e33d3116a561dc",
         "perf/runtime-lazy-imports-and-workers": "7b3b62c7dfb494001d8a3ce3637981a09ada574b",
@@ -2210,6 +2210,6 @@
     "1814e1b2bdf1",
     "5b9f1b6de8f3"
   ],
-  "lastPublishAt": 1797072301546,
-  "lastPublishHash": "8b6bbe457c04"
+  "lastPublishAt": 1797128641734,
+  "lastPublishHash": "23ed80b4cf61"
 }
