@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": 1797230545726,
-  "lastCheckAt": 1797230545727,
-  "nextCheckAt": 1797231445727,
+  "generatedAt": 1797303031797,
+  "lastCheckAt": 1797303031797,
+  "nextCheckAt": 1797303931797,
   "watch": {
     "repos": [
       "oceanbase/seekdb",
@@ -23,7 +23,7 @@
     {
       "name": "oceanbase/seekdb",
       "url": "https://github.com/oceanbase/seekdb",
-      "branchCount": 167,
+      "branchCount": 171,
       "tagCount": 10,
       "branches": [
         {
@@ -157,7 +157,7 @@
       "name": "oceanbase/powercontext",
       "url": "https://github.com/oceanbase/powercontext",
       "branchCount": 128,
-      "tagCount": 39,
+      "tagCount": 40,
       "branches": [
         {
           "name": "2026-competition",
