@@ -38,7 +38,7 @@
         "codex/macos15-package-20261117": "c64d88ca1c2aedb6e19ef821fa55f41c8b37b526",
         "codex/macos-parallel-20261117": "95e92248052c0539b2f5777b92dc8b8156e627d5",
         "codex/micro-block-rust": "d2eba1979c0756bc805071ffefabc71989f56aed",
-        "codex/multica-pg-8e6f": "73f0521c4612a9db13b0fa1cda7d5394c28c2144",
+        "codex/multica-pg-8e6f": "5fc4de326245ad9f2260eb92b2bafaa9a30a719a",
         "codex/mysqltest-ci-candidates-101": "52aeaf43a45b3b6273ebc19d8ef1d3b5fac751ae",
         "codex/namespace-single-process-phase01": "cbce10c0f344c948e0f7d88d0ba9ad253f9de970",
         "codex/namespace-worker-direct-v19": "34d3345086158060f472d88bccf74874143b4b6e",
@@ -118,7 +118,7 @@
         "feature/plugin": "ae13fa0ec11a037a793dbf892787348e05c9ca22",
         "feature/rust": "8357e72516c8aa32468e91f1978ce73ca92d2069",
         "feature/rust-architecture-boundaries": "f75050ba76d5d55d059cedc88f8ba85a749338f7",
-        "feature/seekrust-view-select": "071a583699109a6a99b55c4547b0afe7a9e92a3b",
+        "feature/seekrust-view-select": "bf78da86a2669f4708d33526f7e8406c3930a467",
         "feature/wasm-plugin": "1e649b0580c37e96baf71afa91ac95e8e8495278",
         "feature/webassembly": "25419a1dab57130da2fc53fcd500d89ea2b5db1a",
         "fix/SEEK-1165-capture-index": "4e65b4abe3eb6289a6a24d672d11c4d5fc5c7ec0",
@@ -2239,6 +2239,6 @@
     "5b9f1b6de8f3",
     "83c4596c4bb4"
   ],
-  "lastPublishAt": 1797450941582,
-  "lastPublishHash": "1bc898df3df2"
+  "lastPublishAt": 1797470391406,
+  "lastPublishHash": "8bcbe732f0b6"
 }
