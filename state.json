@@ -38,7 +38,7 @@
         "codex/macos15-package-20261117": "c64d88ca1c2aedb6e19ef821fa55f41c8b37b526",
         "codex/macos-parallel-20261117": "95e92248052c0539b2f5777b92dc8b8156e627d5",
         "codex/micro-block-rust": "d2eba1979c0756bc805071ffefabc71989f56aed",
-        "codex/multica-pg-8e6f": "03839cf323cfcab566764ebc8be5ad30216afe47",
+        "codex/multica-pg-8e6f": "faf5efe0069245160da0369756ef8b6cfc8f7e4e",
         "codex/mysqltest-ci-candidates-101": "52aeaf43a45b3b6273ebc19d8ef1d3b5fac751ae",
         "codex/namespace-single-process-phase01": "cbce10c0f344c948e0f7d88d0ba9ad253f9de970",
         "codex/namespace-worker-direct-v19": "34d3345086158060f472d88bccf74874143b4b6e",
@@ -2242,6 +2242,6 @@
     "5b9f1b6de8f3",
     "83c4596c4bb4"
   ],
-  "lastPublishAt": 1797535346031,
-  "lastPublishHash": "d702aa2ca8c6"
+  "lastPublishAt": 1797548289133,
+  "lastPublishHash": "05d8c1fcde75"
 }
