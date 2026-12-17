@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": 1797470391405,
-  "lastCheckAt": 1797470391405,
-  "nextCheckAt": 1797471291405,
+  "generatedAt": 1797493084836,
+  "lastCheckAt": 1797493084836,
+  "nextCheckAt": 1797493984836,
   "watch": {
     "repos": [
       "oceanbase/seekdb",
@@ -23,7 +23,7 @@
     {
       "name": "oceanbase/seekdb",
       "url": "https://github.com/oceanbase/seekdb",
-      "branchCount": 178,
+      "branchCount": 177,
       "tagCount": 10,
       "branches": [
         {
@@ -156,7 +156,7 @@
     {
       "name": "oceanbase/powercontext",
       "url": "https://github.com/oceanbase/powercontext",
-      "branchCount": 135,
+      "branchCount": 136,
       "tagCount": 40,
       "branches": [
         {
