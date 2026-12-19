@@ -38,7 +38,7 @@
         "codex/macos15-package-20261117": "c64d88ca1c2aedb6e19ef821fa55f41c8b37b526",
         "codex/macos-parallel-20261117": "95e92248052c0539b2f5777b92dc8b8156e627d5",
         "codex/micro-block-rust": "d2eba1979c0756bc805071ffefabc71989f56aed",
-        "codex/multica-pg-8e6f": "38b716295b5579ea6f370813e0ba80019ff117ff",
+        "codex/multica-pg-8e6f": "16911b9e9605e67d110455d2f0fbd734607bdab6",
         "codex/mysqltest-ci-candidates-101": "52aeaf43a45b3b6273ebc19d8ef1d3b5fac751ae",
         "codex/namespace-single-process-phase01": "cbce10c0f344c948e0f7d88d0ba9ad253f9de970",
         "codex/namespace-worker-direct-v19": "34d3345086158060f472d88bccf74874143b4b6e",
@@ -318,7 +318,7 @@
         "feat/kb-retrieval-optimization": "ecf2c149671b1000565bfeb96c02df02cc550a11",
         "fix/desktop-issue-3063": "b59df1495bc2f85b2a0d46aed9376622bfd82ee7",
         "fix/seekdb-storage-compatibility": "bf9ed15137eb5beb9c751d588fa6af51644b3ef9",
-        "master": "ad26515b9319be7510d7bb5064db5e9405cd99d2",
+        "master": "0329f1619586ac0e11cf4d4550b61c9afccbe661",
         "pc-mate/add-scope-management-module-for-cross-sc-5c3181aff25d": "b5593ca87d5e8bf4c8ad2e2f178b8c78cf897200",
         "perf/authz-audit-batching-and-dedup": "1ebccada46d71b20cb5dcd91a247e19beb1edaad",
         "perf/bg-pipeline-concurrency-and-write-batching": "351ad23ac338177069ce9d1e7cdc65b96b0fc2f0",
@@ -2245,6 +2245,6 @@
     "5b9f1b6de8f3",
     "83c4596c4bb4"
   ],
-  "lastPublishAt": 1797636299690,
-  "lastPublishHash": "8516d167ead6"
+  "lastPublishAt": 1797647341861,
+  "lastPublishHash": "41b59bfbceac"
 }
