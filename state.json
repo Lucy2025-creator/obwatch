@@ -271,7 +271,7 @@
         "codex/ob-startup-probe-20261121": "8994649031bbdde27a7aafce72c699d221769b96",
         "codex/oceanbase-qps-optimization": "180eef6782e2fc11851af09c9188a18be43344f9",
         "codex/organization-dashboard": "4586787b67b2c437d69fedc61be457e723b96f28",
-        "codex/organization-server": "7063b2b13a3e49e718de96fbd64b7eb2a9dedeaa",
+        "codex/organization-server": "d6a3b0d0e8b157c27279f3a662abde5bb19b0975",
         "codex/pc-mate-feishu-conversations": "576e4c8f58f0e4607d1952031ecd1b96a50325e5",
         "codex/pc-mate-intent-tracking": "ceb0e602a913c25120568fd5eb742267ad298dd5",
         "codex/powercontext-ci-image-smoke": "b027a0bb92e163c777b56287057e8599b600d0c9",
@@ -321,10 +321,10 @@
         "master": "fa3ce70e9ca8f001e7732c56b7982e70276e4d63",
         "pc-mate/add-scope-management-module-for-cross-sc-5c3181aff25d": "b5593ca87d5e8bf4c8ad2e2f178b8c78cf897200",
         "perf/authz-audit-batching-and-dedup": "1ebccada46d71b20cb5dcd91a247e19beb1edaad",
-        "perf/bg-pipeline-concurrency-and-write-batching": "351ad23ac338177069ce9d1e7cdc65b96b0fc2f0",
+        "perf/bg-pipeline-concurrency-and-write-batching": "752e37ef2d5190b28dbcebcea5f32d0e1518938f",
         "perf/chaos-locust-config-and-scale": "229b7cc4d90f00e20795af4b1e534911be975ebc",
         "perf/persistence-and-search-hotpaths": "553f1d0845362d8fbdee6dd3e78ff08b120d61be",
-        "perf/prepare-context-fanout-and-edge": "159220acb797cb45e2f2478a34f6c05c6fa30067",
+        "perf/prepare-context-fanout-and-edge": "be3bba206552ba2d479698be02bce9371888183f",
         "perf/runtime-lazy-imports-and-workers": "f28404229249ed5921270e2c0e95ef10bb4a46db",
         "perf/shared-embedding-batching": "9ec29155605d07f15bb66bd8503d5e915b13fc81",
         "perf/sqlite-vec-no-numpy": "3673c5cb58ddc034440b3c45ac5f14bbc4fe44ad",
@@ -2245,6 +2245,6 @@
     "5b9f1b6de8f3",
     "83c4596c4bb4"
   ],
-  "lastPublishAt": 1797783104258,
-  "lastPublishHash": "a18bb7899cee"
+  "lastPublishAt": 1797797234113,
+  "lastPublishHash": "938cb944697d"
 }
