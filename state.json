@@ -318,7 +318,7 @@
         "feat/kb-retrieval-optimization": "ecf2c149671b1000565bfeb96c02df02cc550a11",
         "fix/desktop-issue-3063": "f2f60bd4c01cc89836bf7d9653ec3d3018fcb096",
         "fix/seekdb-storage-compatibility": "bf9ed15137eb5beb9c751d588fa6af51644b3ef9",
-        "master": "fa3ce70e9ca8f001e7732c56b7982e70276e4d63",
+        "master": "a605dd3e83dfb2d106f89710bf9fdc0c9aea44e7",
         "pc-mate/add-scope-management-module-for-cross-sc-5c3181aff25d": "b5593ca87d5e8bf4c8ad2e2f178b8c78cf897200",
         "perf/authz-audit-batching-and-dedup": "1ebccada46d71b20cb5dcd91a247e19beb1edaad",
         "perf/bg-pipeline-concurrency-and-write-batching": "752e37ef2d5190b28dbcebcea5f32d0e1518938f",
@@ -2245,6 +2245,6 @@
     "5b9f1b6de8f3",
     "83c4596c4bb4"
   ],
-  "lastPublishAt": 1797809702575,
-  "lastPublishHash": "938cb944697d"
+  "lastPublishAt": 1797820917971,
+  "lastPublishHash": "b7a52c3fa70a"
 }
