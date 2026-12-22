@@ -167,7 +167,7 @@
         "peg-parser-mvp": "79c3abbc8f876bfbfc341fc2b9ffd6468fec62a3",
         "perf/seekrust-release-size-67294c835": "31f9bf338d27477d49d3ecd5df59d62a516f3b52",
         "refactor/full-block-sizes-opt-in": "9407bbd625ab92a1484f948da36fc014022c99ea",
-        "refactor/pl-sql-execution-boundary": "62af64c084a7c19638fa38ac0faf68f707cc8d26",
+        "refactor/pl-sql-execution-boundary": "371d36a326d7e9f2573cb6764d1f8c97a325760f",
         "refactor/seekrust-refpact-layers": "a81e3054ee2572058edb8a30dec74a1c889147cf",
         "refactor/sql-file-rust-parser": "1e649b0580c37e96baf71afa91ac95e8e8495278",
         "release/1.2.0": "099c95dab1e999baa1ce3c087b3abd75a3991e1a",
@@ -274,7 +274,7 @@
         "codex/managed-gateway-p0": "077086fbc09da8fd0f0acdf175135d37a963c2af",
         "codex/managed-ops-intel-candidate-20261122": "57bee628184dc3ae96ad22209405b137d80a80ed",
         "codex/managed-ops-intel-diagnostic-20261122": "a1b30f0d092d91c11fee6c811ad9571ed7e139f1",
-        "codex/memory-consumption-rfc": "dfeef5e6de3b27ddfde2a7bb2b983152942f226d",
+        "codex/memory-consumption-rfc": "096d3ee81d1ec6d3c076638fdf55396b4245b42d",
         "codex/minimax-m4-blog": "dd1aac05604adf112c649c9044cd1e82c3bed79f",
         "codex/ob-startup-probe-20261121": "8994649031bbdde27a7aafce72c699d221769b96",
         "codex/oceanbase-qps-optimization": "180eef6782e2fc11851af09c9188a18be43344f9",
@@ -297,7 +297,7 @@
         "codex/scope-recall": "8a9a4897644ae053fd6f3d3f880f36c7bf012cbb",
         "codex/structured-profile-rfc": "0bbeaaad9c07c6db11a6ebd89fa91ab869cb517e",
         "codex/structured-profile-search-rfc": "d4a54a99aee78a099dc5b0092754ffc13d10593b",
-        "codex/topic-validation-simplify": "57455dd0b5fe677d3be9e0fcddc7afbea6c2f561",
+        "codex/topic-validation-simplify": "ccee451da7d292a0ed75c45d89fbf296e51e72e5",
         "codex/upgrade-grafana-12-4-17": "12fae22dc343601f778e73b47d9e4e6607269945",
         "codex/windows-log-probe-20261121": "e623d1a9756fec2504a95897846fcad5f98f8998",
         "codex/zcode-connection-diagnosis-20261121": "a82bbb42413b24dd74ad0c8f3b2b3e792fda87f5",
@@ -326,7 +326,7 @@
         "feat/kb-retrieval-optimization": "ecf2c149671b1000565bfeb96c02df02cc550a11",
         "fix/desktop-issue-3063": "f2f60bd4c01cc89836bf7d9653ec3d3018fcb096",
         "fix/seekdb-storage-compatibility": "bf9ed15137eb5beb9c751d588fa6af51644b3ef9",
-        "master": "ccba88aa746edb45dd9dbf75fc63f8dd8507221e",
+        "master": "329a9b72a356a78449ec4e90e109add06fbe88e6",
         "pc-mate/add-scope-management-module-for-cross-sc-5c3181aff25d": "b5593ca87d5e8bf4c8ad2e2f178b8c78cf897200",
         "perf/authz-audit-batching-and-dedup": "1ebccada46d71b20cb5dcd91a247e19beb1edaad",
         "perf/bg-pipeline-concurrency-and-write-batching": "8ba08b3f71af7172897cfecafac8a67467a706ee",
@@ -2253,6 +2253,6 @@
     "5b9f1b6de8f3",
     "83c4596c4bb4"
   ],
-  "lastPublishAt": 1797955936508,
-  "lastPublishHash": "89c64d5adafb"
+  "lastPublishAt": 1797975014597,
+  "lastPublishHash": "f5d40104270a"
 }
