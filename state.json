@@ -110,6 +110,7 @@
         "enable-seekdb-ci-workflow-dispatch": "1ad7dfd96b362d8ee72eda87c8b8cff0d0906ccf",
         "enhancement/ai-function": "e78d73e191eb06324413106eea5ac6a99d811862",
         "enhancement-ai": "d0859977ff7e41c9a4a65227e80752754419ee7f",
+        "experiment/pg19-release-size-30m": "ecd9f7e1f6bfbe5fbc1b3b2aa5f0d5341fc8e4ce",
         "experiment/row-writer": "78f8fa8cca01969b7849a96474ca611b168711f3",
         "experiment/wasm-performance": "6b7d678e9a750b86f389ab9b599a5e4d6cfa4830",
         "feat/embedded-mode": "599b5ff793ca26fb860c1ae6110bbf5602ca55a2",
@@ -131,7 +132,7 @@
         "fix/SEEK-1176-explain-address": "b0e6f1a1acff6ecfea893592aa60820aa3a39e84",
         "fix_ob_deploy_version_master": "7cc2bbeaae46c69bf80bf9ff7e4d087d0c5c1a33",
         "fix_ob_deploy_version": "e2bcec5953d9a4539dab655a0891610a81c427ab",
-        "fix/pg19-core-session-dml-ef92619": "f1307adad7cf7dbbfc0ec796386b4466c66d99da",
+        "fix/pg19-core-session-dml-ef92619": "7b164d50b5e88f4d4e78d2bb493057cc3558e487",
         "fix/seek634-multivalue-index-stats": "11758cc2568de1c139bf99ce75688bbc9514bc66",
         "fix/seek1176-posix-unicode": "ddca813a30b1fc225112d817c6df8a8aa888b054",
         "fix/seek1180-geodesic-area-release141": "38abc00dfac6a76291e052c1df94b947d4ea4631",
@@ -277,7 +278,7 @@
         "codex/managed-gateway-p0": "a9ed9b32bda1277dd4773c69ca90daf643a3101e",
         "codex/managed-ops-intel-candidate-20261122": "57bee628184dc3ae96ad22209405b137d80a80ed",
         "codex/managed-ops-intel-diagnostic-20261122": "a1b30f0d092d91c11fee6c811ad9571ed7e139f1",
-        "codex/memory-consumption-rfc": "eefa925a1e18f12410a6bde62334b03b1f5e20f9",
+        "codex/memory-consumption-rfc": "51bc0f60c9f93ff61d9a69094c76d821a5829704",
         "codex/minimax-m4-blog": "dd1aac05604adf112c649c9044cd1e82c3bed79f",
         "codex/ob-startup-probe-20261121": "8994649031bbdde27a7aafce72c699d221769b96",
         "codex/oceanbase-qps-optimization": "180eef6782e2fc11851af09c9188a18be43344f9",
@@ -2258,6 +2259,6 @@
     "5b9f1b6de8f3",
     "83c4596c4bb4"
   ],
-  "lastPublishAt": 1798040117674,
-  "lastPublishHash": "9545ffbd3dd8"
+  "lastPublishAt": 1798059293612,
+  "lastPublishHash": "4bed6ac80d36"
 }
