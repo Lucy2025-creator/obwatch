@@ -119,7 +119,7 @@
         "feat/table-functions-schema-free": "59592357b113d3469844595626624a0197374764",
         "feature/native-heap-row-keys": "b7a2d1c4a7f7daff7da24030a4972ddca8bfc89e",
         "feature/optimize-wasm": "bfdb5900d4f73792f45358885e752b2803a9cd02",
-        "feature/plpgsql-wasm-spi": "dd8ac4922b3a1170034d206c68de6c31081cc4ba",
+        "feature/plpgsql-wasm-spi": "252c3a95c9d3dc09fed4945e6ffae0cca7b9116e",
         "feature/plugin": "ae13fa0ec11a037a793dbf892787348e05c9ca22",
         "feature/room-seq-optimizations": "f2aa3da181f68808a02bc52548e506707f37fdc7",
         "feature/rust": "8357e72516c8aa32468e91f1978ce73ca92d2069",
@@ -168,7 +168,7 @@
         "peg-mysqltest-dc35afd29": "dc35afd29fe13ebbd1605dd50806ca88d5106ceb",
         "peg-parser-mvp": "79c3abbc8f876bfbfc341fc2b9ffd6468fec62a3",
         "perf/seekrust-release-size-67294c835": "31f9bf338d27477d49d3ecd5df59d62a516f3b52",
-        "refactor/ddl-commands": "4551a842428b50ad6d4ecc5cd2328ea1e05b1e53",
+        "refactor/ddl-commands": "72257e5cee8ce6c67ace1af5518eb63ea572fc56",
         "refactor/full-block-sizes-opt-in": "9407bbd625ab92a1484f948da36fc014022c99ea",
         "refactor/pl-sql-execution-boundary": "371d36a326d7e9f2573cb6764d1f8c97a325760f",
         "refactor/seekrust-refpact-layers": "a81e3054ee2572058edb8a30dec74a1c889147cf",
@@ -248,6 +248,7 @@
         "codex/ci-stability-validation-20261121-12": "973ff35c0ed49faea98269a227fdacb45ac7445e",
         "codex/ci-stability-validation-20261121": "c7bb839c4553cb4897121114f1842604b9994a23",
         "codex/cli-junkrat77": "c0ca051ad94da167e8c5a54c450f045afa3c849d",
+        "codex/cluster-backoff": "9922043bdec443a3bf7984f76eb1b256660186d9",
         "codex/dashboard-scope-browser": "c8eab0227dcb284f5ab2b9ca30df6b88f989e6a4",
         "codex/desktop-overview-first-use": "abb8309b94092bed91d1b2b932a8e19c7a3de294",
         "codex/desktop-qualification-2725-last-failure": "c062f24141f8062fac904c728d9270c9dfcc3c9c",
@@ -269,6 +270,7 @@
         "codex/dsh-panel-updates": "c5e4ec14e38051bd0c3c7a55421771294965cbbb",
         "codex/dsh-pet-dashboard-acceptance": "ba72ad6e6f020de2ce98d3f31dcc7a2bf793d728",
         "codex/dsh-pet-memory-2606": "bc046e6623f9804d2acf5aadbac57fc1d8c3af75",
+        "codex/enterprise-schema": "664b1ab9ed8fe982b6f0c00f9ec7623536694f00",
         "codex/fix-2375-dsh-bundle-selection": "62b50c709dda78c32cc3ce3eefc6c3137b57ec9a",
         "codex/fix-desktop-issue-2948": "511ec9d0a086bac5cfbc27afa263754ae7b85d18",
         "codex/fix-desktop-issue-2952": "fafef99cdf2f6ea660e7e5c141355fdd584908d4",
@@ -277,6 +279,7 @@
         "codex/fix-twine-metadata-check": "c1f70324720605c8471ab458a776c11e6f06d32c",
         "codex/harbor-shared-download-cache": "169ad491c8a48283fd4cfea51e009a6edb508294",
         "codex/hybrid-memory-recall": "2d1786a4c559abe884db50926373c9fac68a35ca",
+        "codex/implement-3481": "ebf542bfa0e5cc0927c2a3ce8774fe9073079913",
         "codex/managed-gateway-p0": "a9ed9b32bda1277dd4773c69ca90daf643a3101e",
         "codex/managed-ops-intel-candidate-20261122": "57bee628184dc3ae96ad22209405b137d80a80ed",
         "codex/managed-ops-intel-diagnostic-20261122": "a1b30f0d092d91c11fee6c811ad9571ed7e139f1",
@@ -2263,6 +2266,6 @@
     "5b9f1b6de8f3",
     "83c4596c4bb4"
   ],
-  "lastPublishAt": 1798124586125,
-  "lastPublishHash": "644298fa2145"
+  "lastPublishAt": 1798144802124,
+  "lastPublishHash": "f321f8afab0a"
 }
