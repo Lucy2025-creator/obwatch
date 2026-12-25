@@ -119,7 +119,7 @@
         "feat/table-functions-schema-free": "59592357b113d3469844595626624a0197374764",
         "feature/native-heap-row-keys": "b7a2d1c4a7f7daff7da24030a4972ddca8bfc89e",
         "feature/optimize-wasm": "bfdb5900d4f73792f45358885e752b2803a9cd02",
-        "feature/plpgsql-wasm-spi": "252c3a95c9d3dc09fed4945e6ffae0cca7b9116e",
+        "feature/plpgsql-wasm-spi": "e61371ec96c8e230f5e91b689287ac851a9ea4dd",
         "feature/plugin": "ae13fa0ec11a037a793dbf892787348e05c9ca22",
         "feature/room-seq-optimizations": "f2aa3da181f68808a02bc52548e506707f37fdc7",
         "feature/rust": "8357e72516c8aa32468e91f1978ce73ca92d2069",
@@ -127,6 +127,7 @@
         "feature/seekrust-fixed-offset": "ca92de18576c5a781fcf4004df86c59789bcb4d9",
         "feature/seekrust-wasm-plugin": "c7006e758aa458ffb25a375a22a722d7f8c1b857",
         "feature/wasm-plugin": "1e649b0580c37e96baf71afa91ac95e8e8495278",
+        "feature/wasm-scalar-types": "af91988cda3db0bc3e11d4acb15576be1360e8d7",
         "feature/webassembly": "25419a1dab57130da2fc53fcd500d89ea2b5db1a",
         "fix/SEEK-1165-capture-index": "4e65b4abe3eb6289a6a24d672d11c4d5fc5c7ec0",
         "fix/SEEK-1176-ddl-sql-retention": "0a491cae288860b62f38dd13bbaa814934bace7b",
@@ -167,6 +168,7 @@
         "palf-rust-single-stream-macos-test": "0a65ce65cff3864b94134bba5a11b80d1f79cd30",
         "peg-mysqltest-dc35afd29": "dc35afd29fe13ebbd1605dd50806ca88d5106ceb",
         "peg-parser-mvp": "79c3abbc8f876bfbfc341fc2b9ffd6468fec62a3",
+        "perf/create-table-scaling": "d5a1d60b978e2082f177533ea04960ab4a19b26c",
         "perf/seekrust-release-size-67294c835": "31f9bf338d27477d49d3ecd5df59d62a516f3b52",
         "refactor/ddl-commands": "b639886b72ad42a618af624d5cf50d213c465ba1",
         "refactor/full-block-sizes-opt-in": "9407bbd625ab92a1484f948da36fc014022c99ea",
@@ -184,7 +186,7 @@
         "seek1177/worker-clock-domain": "8c110db3c69bfcab08fe9b95ff48fd08da40682a",
         "seek1401-dcl-lock-context-fix": "f79e645a8f03df90cbc3a9f82f212c96312a01e8",
         "seek-763-having-sqlancer-mismatch": "7ed3a295d5acfe3b6d9f04bb32ca6d0434ce0f25",
-        "seekrust": "10b84860405e86fcaaff334a79f984bb7967c2af",
+        "seekrust": "4d39b175494ecd33843a1a0c9eb94943f75c3ccc",
         "sql2": "f965aecd0b66364bed5065557b6d168b6d2c347d",
         "stack/2860-optimizer": "2db85f4407e2908e93a7a822e3331a6a260585bd",
         "test/seek-1478-tablet-memory-budget": "935ed052431bc67e83fdf8f07a66f9e0068f7ccf",
@@ -221,6 +223,7 @@
         "codex/atomic-memory-lease-order": "cf32463ada2f79466bc3c8d86754994cdb2b2766",
         "codex/batch-atomic-verification": "3ad82fe37452231b369dc78bfc38ebe000ac87fb",
         "codex/blog-share-x": "557cbab2d0eb9b282c01c3afd8256cf3548d18ba",
+        "codex/blog-yulou-20261215": "c7bad3f8e337d3c30fcc4ca1402ec93ed1cce662",
         "codex/cache-post-validation-20261121": "ac6c56615527dc134cb4c56dea2feea5da98ef21",
         "codex/ci-2658-cache-stability-20261120": "368de4ad97e7665828e8d4faade254dd1bf710d4",
         "codex/ci-action-archive-acceptance-20261120": "919589c40fe33f182e2ec23331de9f412e8a5b9c",
@@ -338,7 +341,7 @@
         "feat/kb-retrieval-optimization": "ecf2c149671b1000565bfeb96c02df02cc550a11",
         "fix/desktop-issue-3063": "f2f60bd4c01cc89836bf7d9653ec3d3018fcb096",
         "fix/seekdb-storage-compatibility": "bf9ed15137eb5beb9c751d588fa6af51644b3ef9",
-        "master": "8ce80944f27e3622f902bb17ce3a024eaa5969c8",
+        "master": "a53a788a71e889ca1ae29766261bdff2a87d0829",
         "pc-mate/add-scope-management-module-for-cross-sc-5c3181aff25d": "b5593ca87d5e8bf4c8ad2e2f178b8c78cf897200",
         "perf/authz-audit-batching-and-dedup": "1ebccada46d71b20cb5dcd91a247e19beb1edaad",
         "perf/bg-pipeline-concurrency-and-write-batching": "430c8a70c632fd3dd97c56191673147c8be1b01c",
@@ -755,27 +758,6 @@
     ]
   },
   "events": [
-    {
-      "id": "6142dd42b335",
-      "ts": "2026-11-10T04:43:58.998Z",
-      "kind": "branch_update",
-      "repo": "oceanbase/seekdb",
-      "branch": "2026-competition-round2",
-      "sha": "f4d4e26653af823a7601668802f80e374ad6643c",
-      "prevSha": "9f6df2ba5acf871376e22b64a3d0724e4b575044",
-      "title": "oceanbase/seekdb 分支 2026-competition-round2 更新",
-      "url": "https://github.com/oceanbase/seekdb/compare/9f6df2ba5acf871376e22b64a3d0724e4b575044...f4d4e26653af823a7601668802f80e374ad6643c",
-      "topic": {
-        "score": 10,
-        "strong": true,
-        "hits": [
-          "competition",
-          "2026",
-          "分支名含赛事词"
-        ]
-      },
-      "readme": ""
-    },
     {
       "id": "afb109ccde0c",
       "ts": "2026-11-10T13:03:48.987Z",
@@ -2172,6 +2154,24 @@
         "hits": []
       },
       "readme": "# 专注小岛 适合 8 岁左右儿童的家庭认知练习网页。包含星星搜寻、数字接力、红灯绿灯，以及有不计时示范和错题复盘的考试节奏演练。 ## 使用方法 - **离线使用**：下载 [focus-island-offline.html](focus-island-offline.html) 后，用电脑浏览器打开。 - **本地运行**：在项目目录运行 `python3 -m http.server 3000`，再访问 `http://localhost:3000/`。 - **重新"
+    },
+    {
+      "id": "4fcdd0ffaa30",
+      "ts": "2026-12-25T07:28:44.801Z",
+      "kind": "branch_new",
+      "repo": "oceanbase/powercontext",
+      "branch": "codex/blog-yulou-20261215",
+      "sha": "c7bad3f8e337d3c30fcc4ca1402ec93ed1cce662",
+      "title": "oceanbase/powercontext 新分支 codex/blog-yulou-20261215",
+      "url": "https://github.com/oceanbase/powercontext/tree/codex/blog-yulou-20261215",
+      "topic": {
+        "score": 1,
+        "strong": false,
+        "hits": [
+          "2026"
+        ]
+      },
+      "readme": ""
     }
   ],
   "seen": [
@@ -2264,8 +2264,9 @@
     "78b4f3fb4b85",
     "1814e1b2bdf1",
     "5b9f1b6de8f3",
-    "83c4596c4bb4"
+    "83c4596c4bb4",
+    "4fcdd0ffaa30"
   ],
-  "lastPublishAt": 1798159774982,
-  "lastPublishHash": "207e97bdb397"
+  "lastPublishAt": 1798183728405,
+  "lastPublishHash": "ba4092cf24ac"
 }

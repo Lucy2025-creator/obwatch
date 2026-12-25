@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": 1798159774981,
-  "lastCheckAt": 1798159774981,
-  "nextCheckAt": 1798160674981,
+  "generatedAt": 1798183728405,
+  "lastCheckAt": 1798183728405,
+  "nextCheckAt": 1798184628405,
   "watch": {
     "repos": [
       "oceanbase/seekdb",
@@ -23,7 +23,7 @@
     {
       "name": "oceanbase/seekdb",
       "url": "https://github.com/oceanbase/seekdb",
-      "branchCount": 189,
+      "branchCount": 191,
       "tagCount": 10,
       "branches": [
         {
@@ -156,7 +156,7 @@
     {
       "name": "oceanbase/powercontext",
       "url": "https://github.com/oceanbase/powercontext",
-      "branchCount": 150,
+      "branchCount": 151,
       "tagCount": 41,
       "branches": [
         {
@@ -178,6 +178,11 @@
           "name": "codex/artifact-upload-validation-20261121",
           "sha": "d2eeda8d34d340616da749703da87f8d58029d17",
           "url": "https://github.com/oceanbase/powercontext/tree/codex/artifact-upload-validation-20261121"
+        },
+        {
+          "name": "codex/blog-yulou-20261215",
+          "sha": "c7bad3f8e337d3c30fcc4ca1402ec93ed1cce662",
+          "url": "https://github.com/oceanbase/powercontext/tree/codex/blog-yulou-20261215"
         },
         {
           "name": "codex/cache-post-validation-20261121",
@@ -376,6 +381,18 @@
     }
   ],
   "events": [
+    {
+      "ts": "2026-12-25T07:28:44.801Z",
+      "kind": "branch_new",
+      "repo": "oceanbase/powercontext",
+      "branch": "codex/blog-yulou-20261215",
+      "sha": "c7bad3f8e337d3c30fcc4ca1402ec93ed1cce662",
+      "title": "oceanbase/powercontext 新分支 codex/blog-yulou-20261215",
+      "url": "https://github.com/oceanbase/powercontext/tree/codex/blog-yulou-20261215",
+      "strong": false,
+      "score": 1,
+      "clone": null
+    },
     {
       "ts": "2026-12-13T16:29:15.406Z",
       "kind": "user_repo_new",
@@ -1322,18 +1339,6 @@
       "url": "https://github.com/oceanbase/formal-verification",
       "strong": false,
       "score": 0,
-      "clone": null
-    },
-    {
-      "ts": "2026-11-10T04:43:58.998Z",
-      "kind": "branch_update",
-      "repo": "oceanbase/seekdb",
-      "branch": "2026-competition-round2",
-      "sha": "f4d4e26653af823a7601668802f80e374ad6643c",
-      "title": "oceanbase/seekdb 分支 2026-competition-round2 更新",
-      "url": "https://github.com/oceanbase/seekdb/compare/9f6df2ba5acf871376e22b64a3d0724e4b575044...f4d4e26653af823a7601668802f80e374ad6643c",
-      "strong": true,
-      "score": 10,
       "clone": null
     }
   ],
