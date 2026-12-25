@@ -170,7 +170,7 @@
         "peg-mysqltest-dc35afd29": "dc35afd29fe13ebbd1605dd50806ca88d5106ceb",
         "peg-parser-mvp": "79c3abbc8f876bfbfc341fc2b9ffd6468fec62a3",
         "perf/compact-server-30m": "2251f1e3f02d699fef98aeb2002e74135d40ba77",
-        "perf/seekrust-release-size-30m": "458705fa916a92bf0865557f7c0f667a0fdaa193",
+        "perf/seekrust-release-size-30m": "35efab8671883a6bfdfa3974c21da2b0637d1210",
         "perf/seekrust-release-size-67294c835": "31f9bf338d27477d49d3ecd5df59d62a516f3b52",
         "refactor/ddl-commands": "b639886b72ad42a618af624d5cf50d213c465ba1",
         "refactor/full-block-sizes-opt-in": "9407bbd625ab92a1484f948da36fc014022c99ea",
@@ -2270,6 +2270,6 @@
     "83c4596c4bb4",
     "4fcdd0ffaa30"
   ],
-  "lastPublishAt": 1798211149960,
-  "lastPublishHash": "391b2e24d7d9"
+  "lastPublishAt": 1798230866798,
+  "lastPublishHash": "f4298290d1af"
 }
