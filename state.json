@@ -99,7 +99,7 @@
         "cursor/rust-kvcache-evaluation-9803": "caac9a6e666073c424e70c5c89411ba64652c254",
         "cursor/seekdb-cloud-env-ef96": "88528bbc239711d718da198d9de93e0d2811f0d4",
         "del-copt": "b867cec099b8ceb5d241ef310248729d169b54a5",
-        "design/optional-extensions-recovery": "b546dba8515b75de668862a611358fec8945f8f4",
+        "design/optional-extensions-recovery": "6589e7867fa600c167c6f9410c8d17fb1010b477",
         "diagnostic/seek1402-2679-parent": "a2c1f57bf740f38b1b52579fa88cd377b0becd8d",
         "diagnostic/seek-1402-abort-eagain": "b922c7e4cb920e11c18b51e2bfe895a8e1637abb",
         "diagnostic/seek-1402-abort-only-capture": "02d8b6cf29023396811bf20a23f8aa874c50e055",
@@ -171,7 +171,7 @@
         "peg-mysqltest-dc35afd29": "dc35afd29fe13ebbd1605dd50806ca88d5106ceb",
         "peg-parser-mvp": "79c3abbc8f876bfbfc341fc2b9ffd6468fec62a3",
         "perf/compact-server-30m": "2251f1e3f02d699fef98aeb2002e74135d40ba77",
-        "perf/lsm-bounded-reads-c7a117": "a198dae6bec96416ae40cac820f3863f1ce2112f",
+        "perf/lsm-bounded-reads-c7a117": "79dfc260573f5440c298f48104f9750ee66d9551",
         "perf/seekrust-release-size-30m": "ec2f8cff293f75c7d17d3f242cf92c20632f4450",
         "perf/seekrust-release-size-67294c835": "31f9bf338d27477d49d3ecd5df59d62a516f3b52",
         "refactor/ddl-commands": "b639886b72ad42a618af624d5cf50d213c465ba1",
@@ -184,7 +184,7 @@
         "release/1.3.0": "aeadfb274c414ccb78ac502c4268b289372fac77",
         "release/1.4.0": "bf450b4c8deb3c45d85efb1bd5f43e282d101914",
         "release/1.4.1": "5134733b0fd77ba5bc157209aa1c32120c2adcbe",
-        "remove-materialized-views": "849206e585b789af33a046ed463a9e9bba352980",
+        "remove-materialized-views": "adb2cf139c87db74f2c00af3667c9870b94b4511",
         "replayservice": "80b2a29b97f0c21ad1de5d68603e17b18cabba02",
         "research/schema-publish-timing-20261208": "db4eb076e60d3a17dfaa85da29251c89fcb206bf",
         "rust-refractor": "e3c3439850139c59069ac4a16f22d8e8eea395a2",
@@ -2273,6 +2273,6 @@
     "83c4596c4bb4",
     "4fcdd0ffaa30"
   ],
-  "lastPublishAt": 1798292824022,
-  "lastPublishHash": "bd13279b8462"
+  "lastPublishAt": 1798310417913,
+  "lastPublishHash": "21e8d827ddc3"
 }
