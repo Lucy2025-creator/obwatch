@@ -352,11 +352,11 @@
         "feat/desktop-progressive-diagnostics-3154": "36a7802325acc115930e0414414647ccca7ac0e2",
         "feat/desktop-remove-compatibility-table-2938": "a49b02fe1bea77d0b9a9a521ded988df6099a6c6",
         "feat/kb-retrieval-optimization": "ecf2c149671b1000565bfeb96c02df02cc550a11",
-        "feat/startup-migrations": "2a18a0635e101282f567000437bfe0e253fcf2e7",
+        "feat/startup-migrations": "2dd657db3deb9fa3b854e64074d0a2cdea88e42f",
         "feat/structured-profile-attributes": "982bc2b7263d5ad41092cfb6c572019349e535e2",
         "fix/desktop-issue-3063": "9710100311afc7a6a62118cb100e74e05584799d",
         "fix/seekdb-storage-compatibility": "bf9ed15137eb5beb9c751d588fa6af51644b3ef9",
-        "master": "1bf4f546688c533978dd4974d9f0ca0750297afc",
+        "master": "f9beceb1b834ad70762685ec74257db4ed830289",
         "pc-mate/add-scope-management-module-for-cross-sc-5c3181aff25d": "b5593ca87d5e8bf4c8ad2e2f178b8c78cf897200",
         "perf/authz-audit-batching-and-dedup": "1ebccada46d71b20cb5dcd91a247e19beb1edaad",
         "perf/bg-pipeline-concurrency-and-write-batching": "8979f4590a7821a035f66e5e190eba650fc0f6f7",
@@ -2287,6 +2287,6 @@
     "83c4596c4bb4",
     "4fcdd0ffaa30"
   ],
-  "lastPublishAt": 1798558752661,
-  "lastPublishHash": "abb692f393e4"
+  "lastPublishAt": 1798581366293,
+  "lastPublishHash": "a4ae5ed3373d"
 }

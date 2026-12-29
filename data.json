@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": 1798558752660,
-  "lastCheckAt": 1798558752660,
-  "nextCheckAt": 1798559652660,
+  "generatedAt": 1798581366292,
+  "lastCheckAt": 1798581366292,
+  "nextCheckAt": 1798582266292,
   "watch": {
     "repos": [
       "oceanbase/seekdb",
