@@ -20,7 +20,7 @@
         "android": "0d51eae34dd15714eda466fca0d3cc6d85154bac",
         "catalog/ddl-publication": "ef4573ccf00e3518cf4b69be0f429176ccdca704",
         "ci/seek1530-release141-e671ef7a": "e671ef7a324c061cfdbed12a586055fbf2b68862",
-        "cleanup/unused-3136542": "8f3c141620c36bb0d7083c84e8b616ba199c3357",
+        "cleanup/unused-3136542": "aaab1260d55053b3f3bd42d830ce215fc5db98c9",
         "codex/accept-legacy-seekdb-backup-options": "ce32645939bfff75badc1863d454126a2956fa09",
         "codex/accept-legacy-zstd-ddl": "90ddd2d5734a98ff1bd1d0b08602f9fd6cfea3c9",
         "codex/backup-rust-transaction-engine-20261209": "a9867d561ab3a1e690427d1656353b0a117bc47c",
@@ -121,6 +121,7 @@
         "experiment/wasm-performance": "6b7d678e9a750b86f389ab9b599a5e4d6cfa4830",
         "feat/embedded-mode": "599b5ff793ca26fb860c1ae6110bbf5602ca55a2",
         "feat/embedded-mode-1.3.0": "11bfd66be20ced65af8ea61d546aa43c750d07ee",
+        "feat/native-scalar-udf": "8e11080e980c01d852996461125681d98a697b7b",
         "feat/table-functions-schema-free": "59592357b113d3469844595626624a0197374764",
         "feature/native-expression-reuse": "42de01d12f1799e0db5bc45e1bdb32271e0affe5",
         "feature/native-heap-row-keys": "b7a2d1c4a7f7daff7da24030a4972ddca8bfc89e",
@@ -202,8 +203,7 @@
         "test/seek-1478-tablet-memory-budget": "935ed052431bc67e83fdf8f07a66f9e0068f7ccf",
         "tmp/del-copt-nfs-map-20261129": "7810e648156534e9b80c320c648de5896d7e7bbe",
         "willlling/integer-column-range-warnings": "e0b76ea68ba89dfa5923805e275446c12d494912",
-        "windows-mysqltest-fix": "a9a24a3113e52e5c2be90f49ca7af8d0255b0b41",
-        "windows-mysqltest-fix-merged": "cbc22e259da81e3976f35f38ae0720d769b6cfad"
+        "windows-mysqltest-fix": "a9a24a3113e52e5c2be90f49ca7af8d0255b0b41"
       },
       "tags": {
         "v1.4.1": "ab58f3d233bc77481ef409cef7c42abc59326902",
@@ -353,7 +353,7 @@
         "feat/desktop-progressive-diagnostics-3154": "36a7802325acc115930e0414414647ccca7ac0e2",
         "feat/desktop-remove-compatibility-table-2938": "a49b02fe1bea77d0b9a9a521ded988df6099a6c6",
         "feat/kb-retrieval-optimization": "ecf2c149671b1000565bfeb96c02df02cc550a11",
-        "feat/startup-migrations": "5e0f46a66506a015207a4b3e0822532efe27e352",
+        "feat/startup-migrations": "b413cb13383241a075616441244ca4873f23a41b",
         "feat/structured-profile-attributes": "80f949909da63d9106cff001816b4970f8794fbc",
         "fix/atomic-search-score-opt-in": "4c2603caa436cdf97fa19b7c3e162edd77f50505",
         "fix/desktop-issue-3063": "9710100311afc7a6a62118cb100e74e05584799d",
@@ -2291,6 +2291,6 @@
     "83c4596c4bb4",
     "4fcdd0ffaa30"
   ],
-  "lastPublishAt": 1798671280465,
-  "lastPublishHash": "53f62c89bd74"
+  "lastPublishAt": 1798687702997,
+  "lastPublishHash": "b1d406ce89e1"
 }
