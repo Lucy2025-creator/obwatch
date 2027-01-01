@@ -20,7 +20,7 @@
         "android": "0d51eae34dd15714eda466fca0d3cc6d85154bac",
         "catalog/ddl-publication": "ef4573ccf00e3518cf4b69be0f429176ccdca704",
         "ci/seek1530-release141-e671ef7a": "e671ef7a324c061cfdbed12a586055fbf2b68862",
-        "cleanup/unused-3136542": "c8c793d443d402cb9aa9e0b55179b0d017da5d49",
+        "cleanup/unused-3136542": "77c745e543ee733dd8441d7d89d389b2b38d7103",
         "codex/accept-legacy-seekdb-backup-options": "ce32645939bfff75badc1863d454126a2956fa09",
         "codex/accept-legacy-zstd-ddl": "90ddd2d5734a98ff1bd1d0b08602f9fd6cfea3c9",
         "codex/backup-rust-transaction-engine-20261209": "a9867d561ab3a1e690427d1656353b0a117bc47c",
@@ -122,7 +122,7 @@
         "feat/embedded-mode": "599b5ff793ca26fb860c1ae6110bbf5602ca55a2",
         "feat/embedded-mode-1.3.0": "11bfd66be20ced65af8ea61d546aa43c750d07ee",
         "feat/table-functions-schema-free": "59592357b113d3469844595626624a0197374764",
-        "feature/native-expression-reuse": "d928cc58865fac85c239c98db185695c71e48edd",
+        "feature/native-expression-reuse": "80c3e27a3fb787ad18f8b6494ebfa0ea30199173",
         "feature/native-heap-row-keys": "b7a2d1c4a7f7daff7da24030a4972ddca8bfc89e",
         "feature/optimize-wasm": "bfdb5900d4f73792f45358885e752b2803a9cd02",
         "feature/plpgsql-wasm-spi": "52c1849be686c2f61aca66f6d608919290af2800",
@@ -292,7 +292,7 @@
         "codex/g8a-core-script-digest": "d78461083ecead8ce839487ed430eab513cf6a8f",
         "codex/harbor-shared-download-cache": "169ad491c8a48283fd4cfea51e009a6edb508294",
         "codex/hybrid-memory-recall": "2d1786a4c559abe884db50926373c9fac68a35ca",
-        "codex/implement-3481": "22c074756fab4640785c99caffbd07f22f57409c",
+        "codex/implement-3481": "41a856be726837a50d7ff3cfa73eccb7407a97b2",
         "codex/managed-gateway-p0": "7642f2481c0275bf600a4ca2a6e4b3f51dfcffaf",
         "codex/managed-ops-intel-candidate-20261122": "57bee628184dc3ae96ad22209405b137d80a80ed",
         "codex/managed-ops-intel-diagnostic-20261122": "a1b30f0d092d91c11fee6c811ad9571ed7e139f1",
@@ -312,7 +312,7 @@
         "codex/pr2811-harbor-cache": "a157e9ad28b63878cf15c539b035a8e221805fb0",
         "codex/profile-default-prompt": "a228418bdb306e5afbb9d9ac59a30c2c39a2777e",
         "codex/rag-knowledge-base-rfc": "b9a688a4174352a18f542adf237daede617f10cd",
-        "codex/recall-query-limit": "2d0fa7b1961eab1ee1e706f00f5d8395b3c2163b",
+        "codex/recall-query-limit": "157d186cffd56eea7e8eb6aa3eece62f00eb4a6b",
         "codex/release-1.6.0-candidate-gate": "e6020b564073ed1114ccb3dc6770bb159fb648b7",
         "codex/release-v1.5.0": "ecff5fcfc0af1e510149c06956c1abd4cab392d2",
         "codex/release-v1.6.2": "58aa197989f729f373e39bd0b5c97f9163e2bcef",
@@ -2292,6 +2292,6 @@
     "83c4596c4bb4",
     "4fcdd0ffaa30"
   ],
-  "lastPublishAt": 1798787617404,
-  "lastPublishHash": "5fc562a17e71"
+  "lastPublishAt": 1798818773856,
+  "lastPublishHash": "b10bc7546890"
 }
