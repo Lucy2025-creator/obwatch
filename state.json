@@ -20,7 +20,7 @@
         "android": "0d51eae34dd15714eda466fca0d3cc6d85154bac",
         "catalog/ddl-publication": "ef4573ccf00e3518cf4b69be0f429176ccdca704",
         "ci/seek1530-release141-e671ef7a": "e671ef7a324c061cfdbed12a586055fbf2b68862",
-        "cleanup/unused-3136542": "ebb224504e490918f41d480cd16d15ca392b46df",
+        "cleanup/unused-3136542": "6459b71d283f8104613ab0aa30c9a5be41adce1e",
         "codex/accept-legacy-seekdb-backup-options": "ce32645939bfff75badc1863d454126a2956fa09",
         "codex/accept-legacy-zstd-ddl": "90ddd2d5734a98ff1bd1d0b08602f9fd6cfea3c9",
         "codex/backup-rust-transaction-engine-20261209": "a9867d561ab3a1e690427d1656353b0a117bc47c",
@@ -122,7 +122,7 @@
         "feat/embedded-mode": "599b5ff793ca26fb860c1ae6110bbf5602ca55a2",
         "feat/embedded-mode-1.3.0": "11bfd66be20ced65af8ea61d546aa43c750d07ee",
         "feat/table-functions-schema-free": "59592357b113d3469844595626624a0197374764",
-        "feature/native-expression-reuse": "e5c8e36771968ea827494f8da0d162f50c843bf4",
+        "feature/native-expression-reuse": "f0d43af373f3926f12b930957ac35c935c449580",
         "feature/native-heap-row-keys": "b7a2d1c4a7f7daff7da24030a4972ddca8bfc89e",
         "feature/optimize-wasm": "bfdb5900d4f73792f45358885e752b2803a9cd02",
         "feature/plpgsql-wasm-spi": "52c1849be686c2f61aca66f6d608919290af2800",
@@ -2292,6 +2292,6 @@
     "83c4596c4bb4",
     "4fcdd0ffaa30"
   ],
-  "lastPublishAt": 1798857415230,
-  "lastPublishHash": "c3d9c2324174"
+  "lastPublishAt": 1798882655341,
+  "lastPublishHash": "67d2bfafc0bf"
 }
